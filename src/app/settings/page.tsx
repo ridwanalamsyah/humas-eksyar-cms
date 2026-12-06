@@ -16,7 +16,7 @@ export default async function SettingsPage() {
       <SectionHeader
         eyebrow="Akun"
         title="Pengaturan"
-        description="Preferensi akun."
+        description="Akun Anda dan pengelolaan website."
       />
       <SettingsPanels member={me} />
     </AppShell>
