@@ -497,17 +497,12 @@ export async function listContents(opts?: {
       seedByIdOrSlug.set(s.id, s);
       seedByIdOrSlug.set(s.slug, s);
     }
-    const dbItems = rows.map((r) => {
-      const item = row<ContentItem>(r);
-      if (!item.mediaIds || item.mediaIds.length === 0) {
-        const seedMatch =
-          seedByIdOrSlug.get(item.id) ?? seedByIdOrSlug.get(item.slug);
-        if (seedMatch?.mediaIds?.length) {
-          return { ...item, mediaIds: seedMatch.mediaIds };
-        }
-      }
-      return item;
-    });
+    const dbItems = rows.map((r) =>
+      withSeed(
+        row<ContentItem>(r),
+        seedByIdOrSlug.get(String(r.id)) ?? seedByIdOrSlug.get(String(r.slug)),
+      ),
+    );
     const seen = new Set(dbItems.flatMap((c) => [c.id, c.slug]));
     for (const s of seedRows) {
       if (!seen.has(s.id) && !seen.has(s.slug)) {
@@ -522,6 +517,23 @@ export async function listContents(opts?: {
   }
 }
 
+/**
+ * Lengkapi baris DB dengan data arsip (fixtures): foto bila kosong, dan isi
+ * artikel versi panjang bila yang tersimpan masih versi ringkas lama
+ * (belum pernah ditulis ulang di CMS).
+ */
+function withSeed(item: ContentItem, seed: ContentItem | null | undefined): ContentItem {
+  if (!seed) return item;
+  let out = item;
+  if ((!out.mediaIds || out.mediaIds.length === 0) && seed.mediaIds?.length) {
+    out = { ...out, mediaIds: seed.mediaIds };
+  }
+  const dbLen = out.body?.trim().length ?? 0;
+  const seedLen = seed.body?.trim().length ?? 0;
+  if (seedLen > 0 && seedLen > dbLen * 2) out = { ...out, body: seed.body };
+  return out;
+}
+
 export async function getContent(id: ID): Promise<ContentItem | null> {
   try {
     const rows = await client()
@@ -530,14 +542,7 @@ export async function getContent(id: ID): Promise<ContentItem | null> {
       .where(eq(schema.contents.id, id))
       .limit(1);
     if (rows[0]) {
-      const item = row<ContentItem>(rows[0]);
-      if (!item.mediaIds || item.mediaIds.length === 0) {
-        const seedMatch = await fixtures.getContent(id);
-        if (seedMatch?.mediaIds?.length) {
-          return { ...item, mediaIds: seedMatch.mediaIds };
-        }
-      }
-      return item;
+      return withSeed(row<ContentItem>(rows[0]), await fixtures.getContent(id));
     }
     return fixtures.getContent(id);
   } catch {

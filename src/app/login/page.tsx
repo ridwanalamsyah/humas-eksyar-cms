@@ -46,9 +46,11 @@ function LoginInner() {
   const [emailInput, setEmailInput] = useState("");
   const [passwordInput, setPasswordInput] = useState("");
   const params = useSearchParams();
+  // Google adalah cara masuk utama. Kata sandi hanya cadangan (mis. akun tanpa Google).
+  const [showEmail, setShowEmail] = useState(params.get("error") === "CredentialsSignin");
   // Auth.js mengembalikan ?error=CredentialsSignin saat email/kata sandi tidak cocok.
   const [error, setError] = useState<string | null>(
-    params.get("error") === "CredentialsSignin" ? "Email atau kata sandi tim salah." : null,
+    params.get("error") === "CredentialsSignin" ? "Email atau kata sandi salah." : null,
   );
   const callbackUrl = params.get("callbackUrl") || "/dashboard";
   const reduce = useReducedMotion();
@@ -77,7 +79,7 @@ function LoginInner() {
       });
     } catch {
       setBusy(false);
-      setError("Login gagal. Periksa email dan kata sandi tim, lalu coba lagi.");
+      setError("Login gagal. Periksa email dan kata sandi, lalu coba lagi.");
     }
   };
 
@@ -128,49 +130,59 @@ function LoginInner() {
             type="button"
             onClick={handleGoogle}
             disabled={busy}
-            className="mt-7 flex h-12 w-full items-center justify-center gap-3 rounded-xl border border-[#14201a]/12 bg-white text-[15px] font-semibold transition-colors hover:bg-[#f4f6f5] disabled:opacity-50"
+            className="mt-7 flex h-12 w-full items-center justify-center gap-3 rounded-xl bg-[#197a6f] text-[15px] font-semibold text-white transition-colors hover:bg-[#14635a] disabled:opacity-50"
           >
-            <GoogleMark className="size-5" />
+            <span className="grid size-7 place-items-center rounded-full bg-white">
+              <GoogleMark className="size-4" />
+            </span>
             Masuk dengan Google
           </button>
+          <p className="mt-3 text-center text-[13px] leading-relaxed text-[#5c6f66]">
+            Pakai akun Google kampus atau Gmail yang terdaftar.
+          </p>
 
-          <div className="my-6 flex items-center gap-3 text-[13px] text-[#758a80]">
-            <span className="h-px flex-1 bg-[#14201a]/10" />
-            atau
-            <span className="h-px flex-1 bg-[#14201a]/10" />
-          </div>
-
-          <form onSubmit={handleEmailSubmit} className="space-y-3">
-            <input
-              type="email"
-              required
-              value={emailInput}
-              onChange={(e) => setEmailInput(e.target.value)}
-              placeholder="Email"
-              aria-label="Email"
-              disabled={busy}
-              autoComplete="email"
-              className="h-12 w-full rounded-xl border border-[#14201a]/12 bg-[#f9faf9] px-4 text-[15px] outline-none transition placeholder:text-[#758a80] focus:border-[#197a6f] focus:bg-white focus:ring-3 focus:ring-[#197a6f]/15"
-            />
-            <input
-              type="password"
-              required
-              value={passwordInput}
-              onChange={(e) => setPasswordInput(e.target.value)}
-              placeholder="Kata sandi tim"
-              aria-label="Kata sandi tim"
-              autoComplete="current-password"
-              disabled={busy}
-              className="h-12 w-full rounded-xl border border-[#14201a]/12 bg-[#f9faf9] px-4 text-[15px] outline-none transition placeholder:text-[#758a80] focus:border-[#197a6f] focus:bg-white focus:ring-3 focus:ring-[#197a6f]/15"
-            />
+          {showEmail ? (
+            <form onSubmit={handleEmailSubmit} className="mt-6 space-y-3 border-t border-[#14201a]/8 pt-6">
+              <input
+                type="email"
+                required
+                value={emailInput}
+                onChange={(e) => setEmailInput(e.target.value)}
+                placeholder="Email"
+                aria-label="Email"
+                disabled={busy}
+                autoComplete="email"
+                autoFocus
+                className="h-12 w-full rounded-xl border border-[#14201a]/12 bg-[#f9faf9] px-4 text-[15px] outline-none transition placeholder:text-[#758a80] focus:border-[#197a6f] focus:bg-white focus:ring-3 focus:ring-[#197a6f]/15"
+              />
+              <input
+                type="password"
+                required
+                value={passwordInput}
+                onChange={(e) => setPasswordInput(e.target.value)}
+                placeholder="Kata sandi"
+                aria-label="Kata sandi"
+                autoComplete="current-password"
+                disabled={busy}
+                className="h-12 w-full rounded-xl border border-[#14201a]/12 bg-[#f9faf9] px-4 text-[15px] outline-none transition placeholder:text-[#758a80] focus:border-[#197a6f] focus:bg-white focus:ring-3 focus:ring-[#197a6f]/15"
+              />
+              <button
+                type="submit"
+                disabled={busy || !emailInput.trim() || !passwordInput}
+                className="flex h-12 w-full items-center justify-center gap-2 rounded-xl border border-[#14201a]/12 bg-white text-[15px] font-semibold transition-colors hover:bg-[#f4f6f5] disabled:opacity-45"
+              >
+                {busy ? <Loader2 className="size-4 animate-spin" /> : "Masuk"}
+              </button>
+            </form>
+          ) : (
             <button
-              type="submit"
-              disabled={busy || !emailInput.trim() || !passwordInput}
-              className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#197a6f] text-[15px] font-semibold text-white transition-colors hover:bg-[#14635a] disabled:opacity-45"
+              type="button"
+              onClick={() => setShowEmail(true)}
+              className="mx-auto mt-5 flex min-h-11 items-center text-[14px] font-medium text-[#197a6f] hover:underline"
             >
-              {busy ? <Loader2 className="size-4 animate-spin" /> : "Masuk"}
+              Tidak bisa pakai Google?
             </button>
-          </form>
+          )}
         </div>
 
         <Link

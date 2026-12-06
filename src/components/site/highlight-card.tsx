@@ -1,5 +1,5 @@
+import Link from "next/link";
 import {
-  ArrowUpRight,
   BookOpen,
   Briefcase,
   GraduationCap,
@@ -9,6 +9,7 @@ import {
   Users,
 } from "lucide-react";
 import { formatLongDate } from "@/lib/format/dates";
+import { kegiatanHref } from "@/lib/site/kegiatan";
 import type { Kegiatan } from "@/lib/site/schema";
 
 const CATEGORY_ICONS: Record<string, typeof Newspaper> = {
@@ -20,8 +21,8 @@ const CATEGORY_ICONS: Record<string, typeof Newspaper> = {
   kajian: BookOpen,
 };
 
-/** Kartu kegiatan: foto (atau ikon kategori), kategori, tanggal, judul. Ringkasan ada di halaman beritanya. */
-export function HighlightCard({ item }: { item: Kegiatan }) {
+/** Kartu kegiatan: foto (atau ikon kategori), kategori, tanggal, judul. Membuka artikel redaksi prodi sendiri. */
+export function HighlightCard({ item }: { item: Pick<Kegiatan, "title" | "date" | "category" | "image"> }) {
   const Icon = CATEGORY_ICONS[item.category.toLowerCase()] ?? Newspaper;
   const body = (
     <>
@@ -47,9 +48,6 @@ export function HighlightCard({ item }: { item: Kegiatan }) {
         </time>
         <h3 className="mt-1 line-clamp-3 break-words text-[16px] font-bold leading-[1.3] tracking-[-0.015em] text-label group-hover:text-accent sm:mt-1.5 sm:text-[18px]">
           {item.title}
-          {item.source && (
-            <ArrowUpRight aria-label="(situs luar)" className="ml-1 inline size-4 align-[-2px] text-label-3" />
-          )}
         </h3>
       </div>
     </>
@@ -58,16 +56,9 @@ export function HighlightCard({ item }: { item: Kegiatan }) {
   const cls =
     "group relative flex h-full flex-row gap-4 transition active:scale-[0.99] sm:flex-col sm:gap-0";
 
-  return item.source ? (
-    <a
-      href={item.source}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={cls}
-    >
+  return (
+    <Link href={kegiatanHref(item)} className={cls}>
       {body}
-    </a>
-  ) : (
-    <article className={cls}>{body}</article>
+    </Link>
   );
 }

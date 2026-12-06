@@ -87,13 +87,17 @@ const baseConfig: NextAuthConfig = {
       name: "Akun Email / Roster",
       credentials: {
         email: { label: "Email", type: "email" },
-        password: { label: "Kata sandi tim", type: "password" },
+        password: { label: "Kata sandi", type: "password" },
       },
       async authorize(credentials) {
         const rawEmail = (credentials?.email as string)?.trim().toLowerCase() || "";
         if (!rawEmail || !passwordOk(credentials?.password)) return null;
 
-        // Pengurus Admin Utama (Ridwan)
+        // Akun admin utama hanya lewat Google: kata sandi bersama tidak boleh
+        // membuka akses admin (siapa pun yang tahu kata sandi bisa mengetik email admin).
+        if (process.env.VERCEL === "1" && isSuperAdminEmail(rawEmail)) return null;
+
+        // Pengurus Admin Utama (Ridwan) — lewat kata sandi hanya di komputer lokal
         if (isSuperAdminEmail(rawEmail)) {
           const m = members.find((x) => x.id === "mbr-ridwan") ?? members[0];
           return {

@@ -123,7 +123,7 @@ export default async function BeritaPage({ searchParams }: Props) {
               Arsip kegiatan
             </h2>
             <div className="mt-6">
-              <KegiatanExplorer items={site.kegiatan} />
+              <KegiatanExplorer items={site.kegiatan.map(({ body: _body, source: _source, ...k }) => k)} />
             </div>
           </>
         )}

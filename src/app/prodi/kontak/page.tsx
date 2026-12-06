@@ -94,7 +94,7 @@ export default async function KontakPage() {
                 href="https://wa.me/6285642686526"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-8 inline-flex w-fit items-center gap-2 rounded-xl bg-white px-6 py-3 text-[14px] font-semibold text-label shadow-sm transition-all hover:bg-white/90 hover:scale-[1.01]"
+                className="mt-8 inline-flex w-fit items-center gap-2 rounded-xl bg-white px-6 py-3 text-[14px] font-semibold text-[#152e2b] shadow-sm transition-all hover:bg-white/90 hover:scale-[1.01]"
               >
                 Hubungi Admin Jurusan <ArrowUpRight className="size-4" />
               </a>

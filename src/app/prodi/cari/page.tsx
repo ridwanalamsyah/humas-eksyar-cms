@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, Search } from "lucide-react";
 import { contentExcerpt, listPublishedNews } from "@/lib/site/content";
 import { getSite } from "@/lib/site/get-site";
+import { kegiatanHref } from "@/lib/site/kegiatan";
 import { navGroups, prodi } from "@/lib/site/prodi";
 import { getSkripsi } from "@/lib/site/skripsi";
 import { PageHeader } from "@/components/site/page-header";
@@ -75,12 +76,11 @@ export default async function CariPage({ searchParams }: Props) {
     groups.push({
       label: "Kegiatan",
       hits: site.kegiatan
-        .filter((k) => m(`${k.title} ${k.summary} ${k.category}`))
+        .filter((k) => m(`${k.title} ${k.summary} ${k.category} ${k.body ?? ""}`))
         .map((k) => ({
           title: k.title,
-          href: k.source || "/prodi/berita#kegiatan",
+          href: kegiatanHref(k),
           snippet: k.summary,
-          external: !!k.source,
         })),
     });
     groups.push({

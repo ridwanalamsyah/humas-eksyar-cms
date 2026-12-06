@@ -12,7 +12,7 @@ import {
 import { HighlightCard } from "./highlight-card";
 
 /** Arsip kegiatan dengan filter kategori, pencarian, dan filter tahun. */
-export function KegiatanExplorer({ items }: { items: Kegiatan[] }) {
+export function KegiatanExplorer({ items }: { items: Omit<Kegiatan, "body" | "source">[] }) {
   const [q, setQ] = useState("");
   const [cat, setCat] = useState(ALL);
   const [year, setYear] = useState(ALL);

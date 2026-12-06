@@ -363,6 +363,25 @@ export const sorotan = [
     title: "Cetak Generasi Adaptif, Eksyar Gelar Kompetisi Nasional Esai dan Business Case 2026",
     summary:
       "Sebanyak 54 mahasiswa dari 21 perguruan tinggi beradu gagasan inovatif di Cipta Nusantara Fest x Ex-Tion 2026 yang digelar HMJ Ekonomi Syariah, lewat National Essay Competition dan National Business Case Competition.",
+    body: `Aula Fakultas Ekonomi dan Bisnis Islam (FEBI) Kampus I UIN Sunan Gunung Djati Bandung menjadi tempat bertemunya 54 mahasiswa dari 21 perguruan tinggi di Indonesia pada Sabtu–Minggu, 14–15 November 2026. Mereka datang untuk Cipta Nusantara Fest (CNF) x Ex-Tion 2026 Volume 3 Chapter Bandung, kompetisi nasional yang diprakarsai Himpunan Mahasiswa Jurusan (HMJ) Ekonomi Syariah bersama EduAct Creative Hub.
+
+Tema yang diangkat tahun ini adalah "Akselerasi Inovasi sebagai Instrumen Strategis dalam Mendorong Transformasi Digital yang Inklusif dan Adaptif guna Mendukung Pencapaian Sustainable Development Goals (SDGs) 2030".
+
+## Dua cabang lomba, satu tujuan
+
+Kompetisi dibagi ke dalam dua cabang utama: National Essay Competition dan National Business Case Competition. Peserta esai diminta menulis gagasan yang selaras dengan target SDGs, sedangkan peserta business case membedah studi kasus inovasi dan transformasi digital lalu menyusun strategi yang bisa dijalankan. Rangkaian acara dilengkapi National Talkshow dan sesi Wawasan Kebangsaan.
+
+Ketua HMJ Ekonomi Syariah, Muhammad Yudi Saputra, menyebut CNF 2026 dirancang sebagai wadah penguatan budaya akademik sekaligus pengamalan Tri Dharma Perguruan Tinggi. Menurutnya, kedua cabang lomba mendorong mahasiswa berpikir kritis dan analitis, lalu menghasilkan strategi aplikatif di bidang ekonomi, sosial, lingkungan, dan tata kelola.
+
+Ketua Pelaksana, Lukman Nur Hidayat, memastikan seluruh tahapan berjalan lancar, mulai dari seleksi berkas, semifinal, final, hingga malam penganugerahan. Selain mengasah kepemimpinan dan kreativitas peserta jenjang D3, D4, dan S1, forum ini membuka jejaring antarkampus.
+
+## Peserta dari Aceh hingga Nusa Tenggara
+
+Kampus yang mengirim peserta antara lain Universitas Syiah Kuala, Universitas Brawijaya, Universitas Sebelas Maret, Universitas Pendidikan Indonesia, Universitas Jenderal Soedirman, Universitas Negeri Surabaya, Universitas Negeri Malang, Universitas Mataram, UIN Sunan Ampel Surabaya, Universitas Islam Indonesia, Universitas Muhammadiyah Surakarta, Universitas Atma Jaya Yogyakarta, Universitas Pendidikan Ganesha, UPN "Veteran" Jawa Timur, Politeknik Negeri Semarang, Politeknik Negeri Jember, dan Politeknik Perkeretaapian Indonesia Madiun.
+
+Ketua Program Studi Ekonomi Syariah, Dr. Evi Sopiah, M.Ag., CIIQA., CIELP., didampingi Sekretaris Jurusan Anisa Ilma, M.E., memberikan apresiasi kepada panitia. "Kehadiran peserta lintas kampus di Bandung menjadi bukti nyata kontribusi mahasiswa dalam menjawab tantangan pembangunan berkelanjutan," ujarnya.
+
+Panitia berharap gagasan dan model bisnis yang lahir dari CNF x Ex-Tion 2026 tidak berhenti di atas panggung lomba, tetapi benar-benar diterapkan untuk mempercepat ekosistem digital yang inklusif menuju SDGs 2030.`,
     source:
       "https://uinsgd.ac.id/cetak-generasi-adaptif-eksyar-gelar-kompetisi-nasional-esai-dan-business-case-2026/",
     image:
@@ -374,6 +393,23 @@ export const sorotan = [
     title: "Lulusan Ekonomi Syariah Raih Adhi Djati Utama pada Wisuda ke-110",
     summary:
       "Hakiki Ramadhan, S.E., lulusan Ekonomi Syariah FEBI, meraih Adhi Djati Utama, anugerah tertinggi bagi wisudawan terbaik, pada Wisuda ke-110 UIN Sunan Gunung Djati Bandung di Gedung Anwar Musaddad.",
+    body: `Hakiki Ramadhan, S.E., lulusan Program Studi Ekonomi Syariah FEBI, menerima Adhi Djati Utama, anugerah tertinggi UIN Sunan Gunung Djati Bandung bagi wisudawan terbaik. Penghargaan itu diserahkan pada Sidang Senat Terbuka Wisuda ke-110 Program Sarjana, Magister, dan Doktor di Gedung Anwar Musaddad, Sabtu, 21 November 2026.
+
+Rektor UIN Sunan Gunung Djati Bandung, Prof. Dr. H. Rosihon Anwar, M.Ag., menyerahkan langsung penghargaan tersebut didampingi Dekan FEBI, Prof. Dr. H. Dudang Gojali, M.Ag. Wisuda kali ini mengusung tema "Dari Kalam ke Karya: Wisudawan UIN sebagai Arsitek Perubahan".
+
+## Bersaing dengan nominator lintas fakultas
+
+Adhi Djati Utama tidak hanya menilai IPK. Penilaiannya mencakup prestasi akademik, capaian seni dan olahraga, publikasi karya ilmiah, serta hafalan Al-Qur'an. Hakiki, dengan IPK 3,82, terpilih dari lima nominator terbaik yang berasal dari Fakultas Psikologi, Fakultas Sains dan Teknologi, Fakultas Syariah dan Hukum, serta Fakultas Tarbiyah dan Keguruan.
+
+Tugas akhirnya berupa artikel jurnal terakreditasi SINTA 2 tentang pengaruh volatilitas harga komoditas global (minyak, emas, dan CPO) serta risiko geopolitik terhadap Indeks Saham Syariah Indonesia (ISSI) periode 2022–2024. Ia dibimbing oleh Dr. Muhammad Hasanuddin, M.Ag. dan Anisa Ilma, M.E.
+
+Selama kuliah, Hakiki tercatat sebagai penerima beasiswa GenBI Bank Indonesia, penulis dan kontributor Islamic Finance News (IFN), serta pemegang sejumlah sertifikasi profesi pasar modal. Ia juga aktif sebagai edukator pasar modal syariah bersama IDX Islamic.
+
+## Dari kalam ke karya
+
+Dalam amanatnya, Rektor mengingatkan bahwa kelulusan bukan garis akhir, melainkan pintu menuju pengabdian. Ia memaknai pemindahan tali toga dari kiri ke kanan sebagai simbol peralihan dari dunia kampus yang penuh wacana menuju karya nyata. "Ilmu tanpa amal bagaikan pohon tak berbuah," pesannya, sambil mengajak lulusan tetap berbakti kepada orang tua.
+
+Ketua Program Studi Ekonomi Syariah, Dr. Evi Sopiah, M.Ag., CIIQA., CIELP., didampingi Sekretaris Jurusan Anisa Ilma, M.E., menyampaikan rasa syukur. "Capaian ini sangat membanggakan dan semoga dapat menginspirasi mahasiswa Ekonomi Syariah lainnya," ujarnya. Prodi berharap penghargaan ini menjadi pengingat untuk terus menjaga integritas dan menebar manfaat, baik di dunia profesional maupun di tengah masyarakat.`,
     source:
       "https://uinsgd.ac.id/lulusan-ekonomi-syariah-raih-adhi-djati-utama-pada-wisuda-ke-110/",
     image:
@@ -385,6 +421,21 @@ export const sorotan = [
     title: "HMJ Ekonomi Syariah STAI Muttaqien Purwakarta Studi Banding ke UIN Bandung",
     summary:
       "HMJ Ekonomi Syariah UIN Bandung menerima studi banding HIMAPS Ekonomi Syariah STAI Dr. KH. EZ. Muttaqien Purwakarta di Aula FEBI untuk memperkuat kolaborasi dan wawasan akademik mahasiswa.",
+    body: `Himpunan Mahasiswa Jurusan (HMJ) Ekonomi Syariah UIN Sunan Gunung Djati Bandung menerima kunjungan studi banding Himpunan Mahasiswa Program Studi (HIMAPS) Ekonomi Syariah STAI Dr. KH. EZ. Muttaqien Purwakarta di Aula FEBI, Kamis, 5 November 2026.
+
+Kunjungan ini berlangsung dari pukul 09.00 hingga 14.45 WIB. Acara dibuka dengan pembacaan ayat suci Al-Qur'an dan lagu Indonesia Raya, dilanjutkan laporan ketua pelaksana serta sambutan dari perwakilan kedua himpunan dan pimpinan kampus.
+
+## Berbagi program kerja dan pengalaman berorganisasi
+
+Inti kegiatan adalah pengenalan profil dan departemen masing-masing himpunan, sesi tanya jawab, dan Focus Group Discussion (FGD). Pengurus kedua himpunan saling bertukar cerita tentang program kerja, cara mengelola kegiatan, dan tantangan berorganisasi di kampus.
+
+"Forum ini menjadi kesempatan bagi mahasiswa untuk berbagi pengalaman, mendiskusikan program kerja, dan menggali peluang kolaborasi dalam pengembangan organisasi kemahasiswaan," kata Ketua Program Studi Ekonomi Syariah, Dr. Evi Sopiah, M.Ag.
+
+## Bagian dari kemitraan dua program studi
+
+Studi banding ini dirangkaikan dengan penandatanganan nota kesepahaman (MoU) kemitraan Tridharma antara Program Studi S-1 Ekonomi Syariah UIN Bandung dan Program Studi S-1 Ekonomi Syariah STAI Dr. KH. EZ. Muttaqien Purwakarta. Dengan payung kerja sama tersebut, hubungan antarhimpunan diharapkan berlanjut ke kegiatan bersama, seperti kajian, pelatihan, dan pengabdian kepada masyarakat.
+
+Menurut Dr. Evi, penguatan literasi keuangan syariah penting agar mahasiswa tidak hanya paham teori, tetapi juga mampu membaca perkembangan dan kebutuhan masyarakat. Pertemuan antarmahasiswa seperti ini menjadi salah satu jalannya.`,
     source:
       "https://genhalal.id/perkuat-kolaborasi-dan-wawasan-akademik-hmj-ekonomi-syariah-stai-muttaqien-purwakarta-studi-banding-ke-uin-bandung/",
     image: "/prodi/kegiatan/studi-banding-stai-muttaqien.jpg",
@@ -395,6 +446,23 @@ export const sorotan = [
     title: "Perkuat Tridharma, Prodi Ekonomi Syariah Jalin Kemitraan dengan STAI Muttaqien Purwakarta",
     summary:
       "Prodi S-1 Ekonomi Syariah UIN Bandung dan STAI Dr. KH. EZ. Muttaqien Purwakarta menandatangani MoU kemitraan Tridharma yang mencakup pendidikan, penelitian, pengabdian, dan MBKM.",
+    body: `Program Studi S-1 Ekonomi Syariah UIN Sunan Gunung Djati Bandung resmi menjalin kemitraan dengan Program Studi S-1 Ekonomi Syariah STAI Dr. KH. EZ. Muttaqien Purwakarta. Nota kesepahaman (MoU) tentang Kemitraan dalam Kegiatan Tridharma Perguruan Tinggi ditandatangani di Aula FEBI, Kamis, 5 November 2026.
+
+Penandatanganan dilakukan oleh Ketua Program Studi Ekonomi Syariah UIN Bandung, Dr. Evi Sopiah, M.Ag., dan Ketua Program Studi Ekonomi Syariah STAI Dr. KH. EZ. Muttaqien Purwakarta, Ade Irvi Nurul Husna, M.A.B. Acara ini dirangkaikan dengan studi banding himpunan mahasiswa kedua program studi.
+
+## Lima bidang kerja sama
+
+Kemitraan ini mencakup lima bidang: pendidikan dan pelatihan, penelitian dan pengembangan, pengabdian kepada masyarakat, pelaksanaan program Merdeka Belajar Kampus Merdeka (MBKM), serta kegiatan lain yang sejalan dengan tujuan kerja sama.
+
+Dengan cakupan tersebut, kedua prodi dapat mengembangkan berbagai kegiatan bersama, mulai dari peningkatan mutu pembelajaran, pengembangan kapasitas dosen dan mahasiswa, penelitian kolaboratif, hingga program pemberdayaan masyarakat.
+
+Dr. Evi menyebut kemitraan ini sebagai langkah strategis untuk meningkatkan kualitas sumber daya manusia, memperkuat penelitian, dan memberi kontribusi bagi kesejahteraan masyarakat. "Penguatan literasi keuangan syariah menjadi penting agar mahasiswa tidak hanya memiliki pemahaman teoretis, tetapi mampu memahami perkembangan dan kebutuhan masyarakat," ujarnya.
+
+## Berlaku lima tahun
+
+MoU ini berlaku selama lima tahun sejak ditandatangani. Pelaksanaan teknis setiap program akan diatur lebih lanjut melalui Perjanjian Kerja Sama (PKS) sesuai kegiatan yang disepakati kedua pihak.
+
+Kedua program studi berharap kemitraan ini melahirkan kolaborasi yang berkelanjutan dan memberi manfaat nyata bagi pengembangan akademik serta masyarakat.`,
     source: "https://uinsgd.ac.id/perkuat-tridharma-perguruan-tinggi/",
     image:
       "https://uinsgd.ac.id/wp-content/uploads/2026/11/IMG-20261120-WA0037-scaled.jpg",
@@ -404,7 +472,24 @@ export const sorotan = [
     category: "Pengabdian",
     title: "Siapkan Generasi Qurani yang Melek Digital, Prodi Eksyar Gelar PkM Tata Kelola Masjid di Garut",
     summary:
-      "Program Studi Ekonomi Syariah menyelenggarakan Pengabdian kepada Masyarakat (PkM) Literasi Digitalisasi Keuangan Syariah dan Pengelolaan Aset Masjid bersama Bank Indonesia Jawa Barat dan Bank Muamalat di Masjid Besar Limbangan, Garut.",
+      "Prodi Ekonomi Syariah menggelar PkM literasi keuangan syariah digital dan pengelolaan aset masjid bagi 80 pengurus dari 40 masjid di Masjid Agung Syekh Ja'far Shiddiq, Cibiuk, Garut, bersama Bank Indonesia Jawa Barat dan Bank Muamalat.",
+    body: `Program Studi Ekonomi Syariah FEBI UIN Sunan Gunung Djati Bandung menggelar Pengabdian kepada Masyarakat (PkM) di Masjid Agung Syekh Ja'far Shiddiq, Desa Cibiuk Kidul, Kabupaten Garut, Kamis, 24 September 2026. Temanya "Literasi Digitalisasi Keuangan Syariah dan Pengelolaan Aset Masjid Menuju Tata Kelola yang Akuntabel".
+
+Sebanyak 80 pengurus yang mewakili 40 masjid di wilayah tersebut mengikuti pelatihan ini. Kegiatan terselenggara bersama Bank Indonesia, Bank Muamalat, Baitulmaal Muamalat (BMM), unit Perlindungan Konsumen BI, penyedia layanan QRIS, Pemerintah Desa Cibiuk Kidul, dan MUI Kecamatan.
+
+## Tiga pilar: Al-Qur'an, digital, dan finansial
+
+Ketua Program Studi Ekonomi Syariah, Dr. Evi Sopiah, M.Ag., CIIQA., CIELP., didampingi Sekretaris Jurusan Anisa Ilma, M.E., menjelaskan bahwa kegiatan ini merajut tiga hal: kecintaan pada Al-Qur'an, kemampuan memanfaatkan teknologi, dan kebijaksanaan mengelola keuangan.
+
+Materi utama disampaikan dosen Ekonomi Syariah, Dr. Depid Ismail, S.E., M.E.Sy., QIA., CRMP. Pemaparan teknis datang dari tim Kantor Perwakilan Bank Indonesia Jawa Barat, yaitu Eka Nur Frihatin, Moch. Fikri Akbar Kusumah, dan Zalika Nasser, serta Novi Indra R. dari Bank Muamalat. Mereka membahas literasi keuangan syariah, digitalisasi pengelolaan dana umat, dan tata kelola aset masjid yang akuntabel.
+
+## Tidak berhenti di teori
+
+Setelah sesi materi, pengurus masjid langsung praktik dengan pendampingan tim dosen dan mahasiswa Ekonomi Syariah. "Keterlibatan mahasiswa ini tidak hanya membantu masyarakat secara teknis, tetapi menjadi ajang pembelajaran lapangan yang sejalan dengan semangat tridharma perguruan tinggi," jelas Dr. Evi.
+
+Kegiatan ditutup dengan penyerahan 80 mushaf Al-Qur'an dari Baitulmaal Muamalat untuk peserta dan 16 mushaf dari donatur untuk Masjid Agung Syekh Ja'far Shiddiq. Bank Muamalat juga menyumbangkan karpet untuk menunjang kenyamanan ibadah.
+
+Prodi berharap pengurus masjid dapat memanfaatkan teknologi keuangan digital secara optimal, sehingga masjid tumbuh mandiri, berkelanjutan, dan menjadi pusat lahirnya generasi yang cerdas secara spiritual maupun finansial.`,
     source:
       "https://uinsgd.ac.id/siapkan-generasi-qurani-yang-melek-digital-prodi-eksyar-gelar-pkm-tata-kelola-masjid-di-garut/",
     image:
@@ -416,6 +501,23 @@ export const sorotan = [
     title: "Keluarga Cerdas Lawan Judol & Pinjol lewat Investasi Syariah",
     summary:
       "Galeri Investasi Syariah BEI FEBI mengedukasi Tim Penggerak PKK Kelurahan Padasuka tentang bahaya judi online dan pinjol ilegal, perencanaan keuangan keluarga, serta investasi syariah.",
+    body: `Galeri Investasi Syariah (GIS) UIN Sunan Gunung Djati Bandung mengajak keluarga menjadi benteng pertama menghadapi judi online (judol) dan pinjaman online (pinjol) ilegal. Ajakan itu disampaikan melalui Sekolah Pasar Modal Syariah bertajuk "Keluarga Cerdas, Keluarga Bebas Cemas: Kiat Keluarga Melawan Judol & Pinjol dengan Investasi Syariah" bersama Tim Penggerak PKK Kelurahan Padasuka, Selasa, 4 Agustus 2026.
+
+Peserta mendapat penjelasan tentang bahaya judol dan pinjol ilegal, cara menyusun rencana keuangan keluarga, serta pengenalan investasi syariah sebagai pilihan yang legal, produktif, dan sesuai prinsip syariah.
+
+## Orang tua sebagai garda depan
+
+Kepala GIS UIN Bandung, Gina Sakinah, S.E.Sy., M.E., menekankan bahwa literasi keuangan perlu dimulai dari rumah. "Di era digital saat ini, praktik judi online dan pinjaman online ilegal berkembang semakin masif dan menyasar berbagai lapisan masyarakat, termasuk generasi muda," ujarnya. Dampaknya, kata Gina, bukan hanya pada ekonomi keluarga, tetapi juga keharmonisan rumah tangga, kesehatan mental, dan masa depan pendidikan anak.
+
+Menurutnya, keluarga yang paham keuangan tidak mudah tergiur janji untung instan atau kemudahan pinjaman. Salah satu langkah nyata adalah mengenal instrumen investasi syariah untuk membangun kesejahteraan secara halal dan berkelanjutan.
+
+## Narasumber dari regulator dan pelaku pasar
+
+Materi disampaikan oleh Rachmatul Karimah dari OJK Jawa Barat (Pengawasan Perilaku Pelaku Usaha Jasa Keuangan), Vivi Hendwiyani dari Divisi Pasar Modal Syariah Bursa Efek Indonesia, dan Asep Muhamad Saepul Milah dari PT Kustodian Sentral Efek Indonesia (KSEI). Mereka membahas perlindungan konsumen, pengenalan pasar modal syariah, dan cara berinvestasi dengan aman.
+
+Ketua PKK Kelurahan Padasuka, Siti Alia, S.IP., M.AP., hadir bersama anggotanya. Dalam sesi diskusi, peserta menanyakan ciri investasi ilegal, cara menghindari jebakan pinjol, hingga langkah awal berinvestasi di pasar modal syariah dengan modal terjangkau.
+
+Kegiatan ini sejalan dengan komitmen FEBI, yang menurut Dekan Prof. Dr. H. Dudang Gojali hadir sebagai pemikir, penggerak, dan pelaku ekonomi syariah. GIS berharap peserta pulang tidak hanya dengan pengetahuan, tetapi juga menjadi agen literasi keuangan di lingkungannya.`,
     source:
       "https://uinsgd.ac.id/dorong-keluarga-lawan-judol-dan-pinjol-lewat-investasi-syariah-gis-uin-bandung-edukasi-pkk-padasuka/",
     image:
@@ -426,7 +528,31 @@ export const sorotan = [
     category: "Karir",
     title: "Gandeng Muamalat Institute, Prodi Ekonomi Syariah Cetak Lulusan Kompeten & Profesional",
     summary:
-      "Penandatanganan Perjanjian Kerja Sama (PKS) peningkatan kompetensi SDM serta Seminar Pembekalan Karir “Menjadi SDM Unggul dan Kompetitif dalam Industri Keuangan Syariah” di Aula FEBI Kampus 2.",
+      "Prodi Ekonomi Syariah dan Muamalat Institute menandatangani Perjanjian Kerja Sama pengembangan talenta, dirangkaikan dengan Pembekalan Karir Mahasiswa Tingkat Akhir di Aula FEBI.",
+    body: `Program Studi Ekonomi Syariah UIN Sunan Gunung Djati Bandung menandatangani Perjanjian Kerja Sama dengan Muamalat Institute, lembaga pelatihan, edukasi, dan sertifikasi syariah. Penandatanganan di Aula FEBI ini dirangkaikan dengan Pembekalan Karir Mahasiswa Tingkat Akhir (PKMTA).
+
+Hadir dalam acara tersebut Direktur Eksekutif Muamalat Institute, Dyah Ekowati; Region Head Jawa Barat dan Kalimantan 1 Bank Muamalat, Erick Ermawan; HCBP Region Jabarkal 1 Bank Muamalat Indonesia, Mantiq Al Kindy; serta dosen Ekonomi Syariah, Dr. Irni Cahyani, M.E.
+
+## Karier yang membawa berkah
+
+Dekan FEBI, Prof. Dr. H. Dudang Gojali, M.Ag., menepis anggapan bahwa kuliah Ekonomi Syariah hanya belajar teori agama. Mahasiswa dibekali operasional perbankan syariah, asuransi syariah, pegadaian syariah, hingga analisis produk investasi halal. "Karier bagi lulusannya tidak hanya menghasilkan uang, tapi juga berkah," ujarnya, karena ekonomi dijalankan dengan prinsip keadilan, transparansi, dan bebas riba.
+
+Pilihan kariernya pun luas: praktisi perbankan dan keuangan syariah, konsultan bisnis halal, pengelola lembaga zakat, infak, sedekah, dan wakaf, hingga akademisi dan peneliti.
+
+## Empat bekal menuju dunia kerja
+
+Ketua Program Studi, Dr. Evi Sopiah, M.Ag., mengingatkan bahwa masa kuliah adalah waktu terbaik untuk merencanakan karier. Ia menyebut empat hal yang perlu diasah mahasiswa:
+
+1. Pengalaman langsung lewat praktikum, magang, dan proyek bersama industri.
+2. Integritas, kejujuran, dan etos kerja.
+3. Kepemimpinan, komunikasi, dan kerja tim melalui organisasi.
+4. Lingkar pergaulan yang saling memotivasi dan berbagi informasi peluang kerja.
+
+## Fasilitas industri sebagai laboratorium
+
+Melalui kerja sama ini, Muamalat Institute berkomitmen mendukung pengembangan talenta di lingkungan prodi. Mahasiswa dan dosen Ekonomi Syariah mendapat akses ke fasilitas dan sumber daya Muamalat Institute sebagai laboratorium pembelajaran nyata.
+
+Dengan sinergi kampus dan industri, lulusan Ekonomi Syariah diharapkan siap menjadi penggerak ekosistem ekonomi yang adil dan menyejahterakan.`,
     source:
       "https://uinsgd.ac.id/gandeng-muamalat-institute-uin-bandung-cetak-lulusan-ekonomi-syariah-kompeten-profesional-dan-berkah/",
     image:
@@ -438,6 +564,27 @@ export const sorotan = [
     title: "2 Mahasiswa Ekonomi Syariah Lulus Munaqasah melalui Publikasi Jurnal Ilmiah Terakreditasi SINTA",
     summary:
       "Hakiki Ramadhan (Jurnal Share SINTA 2) dan Sabila Syifa Noorazlina (Jurnal JEMSI SINTA 4) berhasil menempuh sidang munaqasah skripsi jalur publikasi jurnal ilmiah bereputasi.",
+    body: `Dua mahasiswa Program Studi Ekonomi Syariah FEBI UIN Sunan Gunung Djati Bandung, Hakiki Ramadhan dan Sabila Syifa Noorazlina, dinyatakan lulus munaqasah melalui skema tugas akhir berbasis publikasi artikel ilmiah di jurnal terakreditasi nasional. Keduanya menjadi mahasiswa pertama di prodi yang menyelesaikan studi lewat jalur ini.
+
+## Harga komoditas dan saham syariah
+
+Hakiki menerbitkan artikel "Dinamika Harga Komoditas dan Volatilitas Pasar Saham Syariah Indonesia" di Share: Jurnal Ekonomi dan Bisnis Islam terbitan UIN Ar-Raniry, Vol. 15 No. 1 Tahun 2026, yang terindeks SINTA 2.
+
+Penelitiannya menguji pengaruh volatilitas minyak Brent, emas, dan crude palm oil (CPO) terhadap Indeks Saham Syariah Indonesia (ISSI) selama Oktober 2022 hingga Oktober 2024 dengan model GARCH dan EGARCH. Hasilnya, nilai tukar USD/IDR menjadi faktor paling dominan. ISSI dan CPO juga menunjukkan efek leverage yang kuat: kabar buruk mengguncang pasar lebih keras daripada kabar baik.
+
+Temuan ini menunjukkan bahwa pasar saham syariah Indonesia relatif tahan terhadap guncangan geopolitik global, tetapi peka terhadap nilai tukar. Implikasinya, kebijakan makroprudensial perlu menjaga stabilitas rupiah agar minat investor syariah terjaga.
+
+## Pengetahuan, religiusitas, dan sertifikasi halal
+
+Sabila menerbitkan artikel "Pengaruh Pengetahuan dan Religiusitas terhadap Niat Usaha Mikro dan Kecil Penerima Program SEHATI 2025 di Jawa Barat" di JEMSI (Jurnal Ekonomi, Manajemen, dan Akuntansi) Vol. 12 No. 2, April 2026, yang terindeks SINTA 4.
+
+Penelitian ini berangkat dari rendahnya partisipasi pelaku usaha mikro dan kecil (UMK) dalam program Sertifikasi Halal Gratis (SEHATI) BPJPH. Dari survei terhadap 124 pelaku UMK, pengetahuan tentang sertifikasi halal dan tingkat religiusitas terbukti berpengaruh positif dan signifikan terhadap niat mengikuti program. Kedua faktor itu menjelaskan 65,3 persen variasi niat peserta.
+
+## Tradisi riset sejak bangku kuliah
+
+Ketua Program Studi, Dr. Evi Sopiah, M.Ag., CIIQA., CIELP., menyebut capaian ini sebagai tonggak budaya akademik prodi. "Pencapaian ini menjadi bukti bahwa mahasiswa mampu menghasilkan karya ilmiah yang tidak hanya memenuhi tuntutan akademik, tetapi memberikan kontribusi nyata bagi pengembangan ilmu pengetahuan," ujarnya.
+
+Menurutnya, publikasi sejak masa kuliah membangun tradisi riset dan meningkatkan daya saing lulusan. Prodi berharap langkah keduanya diikuti mahasiswa lain.`,
     source:
       "https://uinsgd.ac.id/2-mahasiswa-ekonomi-syariah-lulus-munaqasah-melalui-publikasi-jurnal-ilmiah/",
     image:
@@ -449,21 +596,25 @@ export const sorotan = [
     title: "Sekolah Pasar Modal Syariah 2026 di IDX Jawa Barat",
     summary:
       "115 mahasiswa Program Studi Ekonomi Syariah mendalami konsep pasar modal syariah, instrumen investasi saham syariah, hingga pengelolaan portofolio di Kantor Perwakilan BEI Jawa Barat.",
+    body: `Galeri Investasi Syariah (GIS) Bursa Efek Indonesia FEBI UIN Sunan Gunung Djati Bandung membawa 115 mahasiswa semester 6 Program Studi Ekonomi Syariah belajar langsung di Kantor Perwakilan Bursa Efek Indonesia (BEI) Jawa Barat. Kegiatan bertajuk "Study in IDX Jabar: Sekolah Pasar Modal Syariah (SPMS) 2026" ini digelar pada Selasa, 9 Juni 2026.
+
+## Belajar dari sumbernya
+
+Wakil Dekan I FEBI, Prof. Dr. Iwan Setiawan, S.Ag., M.Pd., M.E.Sy., membuka kegiatan. Ia menegaskan bahwa mahasiswa FEBI perlu pengalaman praktis, bukan hanya teori di kelas. SPMS memberi kesempatan memahami mekanisme pasar modal syariah langsung dari BEI dan Korea Investment and Sekuritas Indonesia (KISI).
+
+Ketua Program Studi, Dr. Evi Sopiah, M.Ag., CIIQA., CIELP., menyebut kegiatan ini bagian dari upaya meningkatkan literasi dan inklusi keuangan syariah di kalangan mahasiswa. "Pengalaman belajar langsung di Bursa Efek Indonesia akan memberikan pemahaman yang lebih komprehensif mengenai ekosistem investasi syariah," jelasnya.
+
+## Materi dari praktisi
+
+Sri Herlinawati, Deputi Kepala BEI Jawa Barat, memaparkan perkembangan pasar modal Indonesia dan peluang investasi bagi generasi muda. Asep Muhammad, S.Pd., Gallery Manager KISI Bandung, menjelaskan langkah praktis memulai investasi dan pentingnya membangun kebiasaan berinvestasi sejak dini.
+
+Pembina GIS BEI FEBI, Agni Aulia, menjelaskan bahwa SPMS dirancang untuk mengenalkan konsep dasar investasi syariah, mekanisme perdagangan efek syariah, dan peluang karier di sektor pasar modal. "Kami berharap kegiatan ini mampu menumbuhkan minat mahasiswa untuk menjadi investor muda yang cerdas, kritis, dan berorientasi pada prinsip-prinsip syariah," ujarnya.
+
+Prodi berharap SPMS 2026 melahirkan generasi muda yang sadar investasi, memiliki literasi keuangan yang baik, dan ikut mengembangkan ekonomi serta keuangan syariah di Indonesia.`,
     source:
       "https://uinsgd.ac.id/spms-2026-di-idx-jabar-mahasiswa-ekonomi-syariah-didorong-melek-investasi-islam/",
     image:
       "https://uinsgd.ac.id/wp-content/uploads/2026/06/IMG-20260611-WA00111-scaled.jpg",
-  },
-  {
-    date: "2026-04-16",
-    category: "Kemahasiswaan",
-    title: "HMJ Ekonomi Syariah Gelar Eksphoria & Pengembangan Potensi Mahasiswa",
-    summary:
-      "Himpunan Mahasiswa Jurusan (HMJ) Ekonomi Syariah menggelar rangkaian Eksphoria untuk mengasah daya kritis, karya tulis buletin artikel, kreativitas bisnis halal, dan kepemimpinan mahasiswa.",
-    source:
-      "https://uinsgd.ac.id/kembangkan-potensi-diri-hmj-ekonomi-syariah-gelar-eksphoria/",
-    image:
-      "https://uinsgd.ac.id/wp-content/uploads/2026/04/IMG-20260416-WA0025-scaled.jpg",
   },
   {
     date: "2026-04-15",
@@ -471,6 +622,19 @@ export const sorotan = [
     title: "Kuliah Bersama Praktisi Bank Muamalat Indonesia",
     summary:
       "120 mahasiswa Ekonomi Syariah belajar langsung dari praktisi Bank Muamalat Indonesia di KCP Buahbatu tentang operasional bank syariah, layanan nasabah, dan peluang industri keuangan syariah di era digital.",
+    body: `Program Studi Ekonomi Syariah FEBI UIN Sunan Gunung Djati Bandung memindahkan ruang kuliahnya ke kantor bank. Sebanyak 120 mahasiswa semester 6 mengikuti "Kuliah Bersama Praktisi Bank Syariah" di Bank Muamalat Indonesia KCP Buahbatu, Rabu, 15 April 2026.
+
+## Tiga praktisi, dua sesi
+
+Kuliah berlangsung dalam dua sesi dengan tiga narasumber dari Bank Muamalat: Seruni Dewi Oktasari (Branch Manager KCP Setiabudi), Erik Mulyana (Branch Manager Dago), dan Masagus Ahmad Rifky (Region Consumer Financing Manager).
+
+Mereka membahas operasional harian bank syariah, strategi melayani nasabah, serta tantangan dan peluang industri keuangan syariah di era digital. Mahasiswa dapat melihat langsung bagaimana akad dan produk yang dipelajari di kelas dijalankan di kantor cabang.
+
+## Menjembatani kampus dan industri
+
+Ketua Program Studi, Dr. Evi Sopiah, M.Ag., didampingi Sekretaris Prodi Anisa Ilma, M.E., menekankan pentingnya kolaborasi akademisi dan praktisi agar kompetensi mahasiswa sesuai kebutuhan industri.
+
+"Mahasiswa diharapkan tidak hanya memahami konsep teoritis perbankan syariah, tetapi mampu melihat implementasinya secara nyata di lapangan," ujarnya. Kuliah bersama praktisi, lanjutnya, menjadi salah satu langkah mencetak lulusan yang adaptif, profesional, dan siap bersaing di sektor keuangan syariah.`,
     source:
       "https://uinsgd.ac.id/tingkatkan-wawasan-prodi-ekonomi-syariah-uin-bandung-gelar-kuliah-bersama-praktisi-bank-muamalat/",
     image:
@@ -482,10 +646,55 @@ export const sorotan = [
     title: "Sertifikasi Juru Sembelih Halal di Cibiru Wetan",
     summary:
       "Sertifikat Juru Sembelih Halal (Juleha) diserahkan kepada 15 warga Desa Cibiru Wetan yang mengikuti pelatihan berbasis SKKNI pada November 2025. Program pengabdian ini memperkuat ekosistem halal di tingkat desa.",
+    body: `Program Studi Ekonomi Syariah FEBI UIN Sunan Gunung Djati Bandung menyerahkan sertifikat Juru Sembelih Halal (Juleha) kepada 15 warga Desa Cibiru Wetan, Kabupaten Bandung, Rabu, 8 April 2026. Sertifikat dari BPJPH pusat ini merupakan hasil Pengabdian kepada Masyarakat (PkM) berupa pelatihan Juleha berbasis SKKNI yang digelar pada November 2025.
+
+## Menjawab kebutuhan pangan halal
+
+Kesadaran masyarakat terhadap gaya hidup halal terus meningkat. Karena itu dibutuhkan juru sembelih yang kompeten untuk memastikan daging yang dikonsumsi masyarakat aman, sehat, dan halal.
+
+Ketua Program Studi, Dr. Evi Sopiah, M.Ag., didampingi Sekretaris Prodi Anisa Ilma, M.E., menjelaskan bahwa pelatihan tidak hanya mengajarkan teknik penyembelihan. "Pelatihan tidak hanya menekankan teknik penyembelihan, tetapi mencakup aspek higienitas, manajemen, serta pemahaman sertifikasi halal," jelasnya.
+
+## Bekal menuju uji kompetensi
+
+Sertifikat ini dapat digunakan peserta untuk praktik penyembelihan sesuai standar, sekaligus menjadi salah satu syarat mengikuti uji kompetensi Badan Nasional Sertifikasi Profesi (BNSP).
+
+Di Indonesia, penyembelihan hewan halal wajib mengikuti Standar Kompetensi Kerja Nasional Indonesia (SKKNI) Nomor 147 Tahun 2022 tentang Juru Sembelih Halal. Standar ini menjamin kehalalan, kesehatan, serta kesejahteraan hewan.
+
+Lewat program ini, prodi ikut memperkuat ekosistem halal mulai dari tingkat desa, sejalan dengan distingsi Ekonomi Syariah UIN Bandung di bidang industri halal.`,
     source:
       "https://uinsgd.ac.id/prodi-ekonomi-syariah-uin-bandung-serahkan-sertifikat-juleha-di-cibiru-wetan/",
     image:
       "https://uinsgd.ac.id/wp-content/uploads/2026/04/IMG_20260416_203512.jpg",
+  },
+  {
+    date: "2026-04-04",
+    category: "Kemahasiswaan",
+    title: "HMJ Ekonomi Syariah Gelar Eksphoria & Pengembangan Potensi Mahasiswa",
+    summary:
+      "HMJ Ekonomi Syariah Kabinet Ekselensi menggelar Eksphoria 2026: seminar bersama OJK, kompetisi business plan dan esai dengan 359 peserta, bazar UMKM halal, dan pertunjukan seni.",
+    body: `Himpunan Mahasiswa Jurusan (HMJ) Ekonomi Syariah FEBI UIN Sunan Gunung Djati Bandung Kabinet Ekselensi menggelar Eksphoria 2026 di Aula Abdjan Soelaeman Kampus I dan Gedung FEBI Kampus II, Sabtu, 4 April 2026.
+
+Eksphoria, singkatan dari Ekonomi Syariah Euphoria, adalah rangkaian kegiatan edukasi, apresiasi, dan aktualisasi ekonomi syariah. Tahun ini temanya "Integrasi Pemikiran Kritis, Inovasi Sosial, dan Kapabilitas Entrepreneurial Berkelanjutan dalam Kerangka Pembangunan Inklusif dan Pencapaian SDGs Indonesia".
+
+## Empat rangkaian acara
+
+**Seminar Ekonomi Syariah.** Narasumber dari Otoritas Jasa Keuangan (OJK) membahas perkembangan ekonomi syariah di Indonesia.
+
+**Kompetisi Business Plan dan Esai.** Sebanyak 359 peserta dari berbagai perguruan tinggi di Indonesia mengikuti kompetisi hingga tahap semifinal. "Kompetisi ini bertujuan mengasah daya kritis, kreativitas, serta kemampuan peserta dalam merumuskan gagasan dan solusi inovatif berbasis ekonomi syariah," jelas Ketua Program Studi, Dr. Evi Sopiah, M.Ag.
+
+**Bazar UMKM Halal.** Pelaku usaha lokal mendapat ruang untuk memperkenalkan produk halal dan memperluas pasar, sekaligus mengedukasi pengunjung tentang pentingnya konsumsi halal.
+
+**Futura Innovation Hub.** Acara ditutup dengan konser musik dan pertunjukan seni yang menghadirkan Kalé, Elbaji, dan Glacier Term, dikemas sebagai hiburan positif yang tetap berlandaskan prinsip syariah.
+
+## Ekonomi syariah sebagai gaya hidup
+
+Dr. Evi, didampingi Sekretaris Prodi Anisa Ilma, M.E., dan Ex-Officio Eksphoria 2026 Deni Supriatna, menjelaskan bahwa Eksphoria lahir dari pesatnya perkembangan ekonomi syariah yang belum diimbangi pemahaman masyarakat, khususnya generasi muda. "Melalui pendekatan ini, ekonomi syariah tidak hanya dipahami sebagai konsep akademik, tetapi menjadi bagian dari gaya hidup dan budaya masyarakat modern," ujarnya.
+
+HMJ berharap Eksphoria menyatukan edukasi, pemberdayaan ekonomi, dan hiburan untuk menumbuhkan literasi ekonomi syariah serta jiwa kewirausahaan halal.`,
+    source:
+      "https://uinsgd.ac.id/tingkatkan-literasi-hmj-ekonomi-syariah-uin-bandung-gelar-eksphoria-2026/",
+    image:
+      "https://uinsgd.ac.id/wp-content/uploads/2026/04/IMG-20260416-WA0025-scaled.jpg",
   },
   {
     date: "2025-04-23",
@@ -493,6 +702,21 @@ export const sorotan = [
     title: "Asesmen Lapangan Akreditasi Program Studi S1 Ekonomi Syariah",
     summary:
       "Pelaksanaan Asesmen Lapangan Akreditasi Program Studi S1 Ekonomi Syariah FEBI UIN Sunan Gunung Djati Bandung menuju predikat akreditasi Unggul.",
+    body: `Program Studi S-1 Ekonomi Syariah FEBI UIN Sunan Gunung Djati Bandung menjalani Asesmen Lapangan (AL) akreditasi BAN-PT di Aula FEBI pada 23–24 April 2025. Tim asesornya adalah Dr. Moehammad Fathorrazi, M.S. dari Universitas Jember dan Dr. A. Turmudi, S.H., M.Ag. dari UIN Walisongo Semarang.
+
+## Optimisme menuju Unggul
+
+Wakil Rektor I UIN Bandung, Prof. Dr. Dadan Rusmana, M.Ag., membuka asesmen dengan nada optimistis. Menurutnya, akreditasi bukan sekadar kewajiban, tetapi kesempatan untuk terus memacu mutu. UIN Bandung sudah terakreditasi Unggul, dan ia berharap semakin banyak prodi menyusul.
+
+Prof. Dadan menyoroti distingsi Ekonomi Syariah di bidang industri halal. Selain ekonom syariah, praktisi keuangan, dan praktisi bisnis, lulusannya disiapkan menjadi praktisi industri halal, selaras dengan Pusat Kajian Halal yang menjadi keunggulan UIN Bandung.
+
+## Klarifikasi data dan dokumen
+
+Kedua asesor menjelaskan bahwa asesmen lapangan bertujuan mengonfirmasi data dan informasi dalam Laporan Evaluasi Diri (LED) prodi. "Siapkan data selengkap-lengkapnya, agar kami bisa membela hasil akreditasi Ekonomi Syariah di hadapan BAN-PT," pinta salah satu asesor.
+
+Asesmen didukung Lembaga Penjaminan Mutu, LP2M, UPT Perpustakaan, Bagian Akademik, dan Rumah Jurnal. Hadir pula Dekan FEBI Prof. Dr. H. Dudang Gojali, M.Ag., para wakil dekan, ketua dan sekretaris prodi, serta tenaga kependidikan.
+
+Dekan berharap prodi yang dipimpin Dr. Evi Sopiah, M.Ag. dan Anisa Ilma, M.E. meraih nilai Unggul, mengingat upaya menjaga mutu sudah dilakukan dari input, proses, hingga lulusan. Harapan itu kini terwujud: Program Studi Ekonomi Syariah UIN Bandung telah terakreditasi Unggul.`,
     source:
       "https://uinsgd.ac.id/wakil-rektor-i-optimistis-prodi-ekonomi-syariah-raih-nilai-unggul/",
     image:
@@ -504,6 +728,21 @@ export const sorotan = [
     title: "FGD Penyusunan Visi Misi & Review Kurikulum OBE",
     summary:
       "Prodi melibatkan asosiasi program studi, OJK, praktisi industri, alumni, dan mahasiswa untuk meninjau visi, misi, dan kurikulum menuju akreditasi unggul.",
+    body: `Program Studi Ekonomi Syariah FEBI UIN Sunan Gunung Djati Bandung menggelar Focus Group Discussion (FGD) Penyusunan Visi Misi dan Review Kurikulum di Aula FEBI, Kamis, 25 April 2024. Kegiatan ini menjadi bagian dari upaya meningkatkan mutu pendidikan menuju akreditasi Unggul.
+
+## Mendengar banyak pihak
+
+FGD menghadirkan Cupian, S.E., M.T., Ph.D., Ketua Asosiasi Program Studi Ekonomi Islam Indonesia; Aman Suparman, Ph.D., Direktur PT Soka Cipta Niaga; dan Ambar Kartika dari Otoritas Jasa Keuangan. Peserta lainnya adalah Komite Penjamin Mutu, Gugus Penjamin Mutu, dosen, praktisi, alumni, dan mahasiswa.
+
+Wakil Dekan I FEBI, Dr. Iwan Setiawan, M.Pd., M.E.Sy., membuka acara. "Kurikulum yang baik adalah kurikulum yang sesuai dengan zamannya. Oleh karena itu, perlu dilakukan update," tegasnya.
+
+## Visi sebagai ruh kinerja
+
+Ketua Program Studi, Dr. Evi Sopiah, M.Ag., CIIQA., CIELP., menjelaskan bahwa penyusunan ulang visi dan misi diperlukan karena visi, misi, tujuan, dan strategi fakultas serta universitas juga berubah. "Visi akan menjadi cara pandang dan ruh yang melandasi kinerja," ujarnya.
+
+Visi itu kemudian diturunkan ke dalam misi, tujuan, strategi, dan kurikulum yang mengikuti perkembangan ilmu pengetahuan, teknologi, serta kebutuhan industri.
+
+Acara ditutup dengan penandatanganan kerja sama dengan Asosiasi Program Studi Ekonomi Islam Indonesia dan PT Soka Cipta Niaga di bidang industri halal.`,
     source:
       "https://uinsgd.ac.id/tingkatkan-kualitas-prodi-ekonomi-syariah-gelar-fgd-penyusunan-visi-misi-dan-review-kurikulum/",
     image:
@@ -514,9 +753,22 @@ export const sorotan = [
     category: "Kewirausahaan",
     title: "Ekspos Produk Kewirausahaan & Lomba Business Plan Mahasiswa",
     summary:
-      "Mahasiswa memamerkan inovasi produk kreatif halal dan proposal bisnis syariah pada kegiatan Ekspos Kewirausahaan FEBI UIN Sunan Gunung Djati Bandung.",
+      "Mahasiswa memamerkan 12 produk hasil praktikum Kewirausahaan Syariah dan mempresentasikan laporan bisnisnya pada Ekspos Produk di Aula FEBI.",
+    body: `Program Studi Ekonomi Syariah FEBI UIN Sunan Gunung Djati Bandung menggelar Ekspos Produk praktikum Kewirausahaan di Aula FEBI, Senin, 11 Desember 2023. Ekspos ini menjadi puncak praktikum yang memadukan capaian mata kuliah Studi Kelayakan Bisnis, Matematika Keuangan, dan Kewirausahaan Syariah.
+
+## Dua bulan membangun usaha
+
+Praktikum berjalan sejak Oktober 2023. Dalam kurang lebih dua bulan, kelompok mahasiswa merancang, memproduksi, dan menjual produk mereka sendiri, lalu melaporkan hasilnya. Sebanyak 12 produk karya mahasiswa dipamerkan dan dipresentasikan di hadapan sekitar 100 peserta yang mewakili setiap kelompok proyek.
+
+Ketua Jurusan, Dr. Evi Sopiah, M.Ag., membuka acara. Ia menyebut tiga hasil yang ingin dicapai: pengalaman praktis berwirausaha, kemampuan berinovasi dan mengembangkan ide menjadi produk yang menguntungkan, serta kemampuan berinteraksi dengan berbagai pihak di dunia bisnis.
+
+## Dari produk ke sertifikasi halal
+
+Acara juga menghadirkan Pendamping Produk Halal dari kalangan mahasiswa Ekonomi Syariah. Mereka memberi arahan tentang proses sertifikasi halal.
+
+"Harapannya, setelah ini setiap tim bisa mengajukan sertifikasi halal untuk produk yang memenuhi syarat sertifikasi halal self declare," ujar Dr. Evi. Langkah ini sekaligus menjadi kontribusi prodi dalam mendukung sertifikasi halal produk UMKM Indonesia.`,
     source:
-      "https://uinsgd.ac.id/asah-jiwa-wirausaha-mahasiswa-febi-gelar-ekspos-produk-kewirausahaan-dan-lomba-business-plan/",
+      "https://uinsgd.ac.id/ekspos-produk-prodi-ekonomi-syariah-tanamkan-semangat-kewirausahaan-mahasiswa/",
     image:
       "https://uinsgd.ac.id/wp-content/uploads/2023/12/IMG-20231212-WA0017.jpg",
   },
@@ -526,10 +778,24 @@ export const sorotan = [
     title: "Kembangkan Ekowisata Halal Indragiri, UIN SGD Raih Penghargaan Bupati Bandung",
     summary:
       "Program Desa Ekowisata Halal di Kecamatan Rancabali yang diinisiasi dosen Ekonomi Syariah meraih penghargaan Sinergi Kolaborasi Program Konservasi Pengembangan Wisata Halal pada Jambore Lingkungan II.",
+    body: `UIN Sunan Gunung Djati Bandung menerima penghargaan dari Bupati Bandung, H. Dadang M. Naser, untuk kategori Sinergi Kolaborasi Program Konservasi Pengembangan Wisata Halal. Penghargaan diserahkan pada Jambore Lingkungan II di Gedong Budaya Sabilulungan, Senin, 16 Desember 2019, dan diterima Rektor saat itu, Prof. Dr. H. Mahmud, M.Si.
+
+Penghargaan ini mengakui program Desa Ekowisata Halal di kawasan Indragiri, Kecamatan Rancabali, Kabupaten Bandung, yang diinisiasi dosen Ekonomi Syariah.
+
+## Dari riset ke desa
+
+Gagasan desa ekowisata halal datang dari Muhammad Hasanuddin, Ketua Jurusan Ekonomi Syariah saat itu, bersama Dr. Sofian Al Hakim, dengan dukungan dosen senior Dr. H. Atang Abd Hakim. Ide ini lahir dari rangkaian riset: manajemen hotel syariah pada 2016, pariwisata halal di Nusa Tenggara Barat dan Aceh pada 2017, serta wisata halal di Singapura dan Malaysia pada 2018.
+
+Riset tersebut diwujudkan setelah para dosen membimbing Kuliah Kerja Nyata mahasiswa di Indragiri pada 2018 dan menemukan berbagai persoalan di lapangan. Sejak itu, konsep desa ekowisata halal disusun bersama warga.
+
+## Wisata ramah muslim tanpa menghapus kearifan lokal
+
+Menurut Hasanuddin, desa ekowisata halal adalah inovasi pemberdayaan masyarakat desa berbasis lingkungan dan wisata yang dipadukan dengan budaya lokal dan nilai religius. Wisata halal tidak berarti mengubah budaya setempat, melainkan menghadirkan layanan wisata yang ramah bagi wisatawan muslim.
+
+Program ini mendapat dukungan Pemerintah Kabupaten Bandung, DPRD, PTPN VIII, Bank Indonesia, lembaga filantropi, serta pemerintah kecamatan dan desa. Para inisiator berharap kawasan ini menjadi laboratorium inklusif bagi sivitas akademika sekaligus sumber kesejahteraan warga.`,
     source:
-      "https://web.archive.org/web/20210212190710/https://es.uinsgd.ac.id/kembangkan-ecowisata-halal-rektor-uin-sgd-raih-penghargaan-dari-bupati-bandung/",
-    image:
-      "https://uinsgd.ac.id/wp-content/uploads/2026/04/IMG-20260416-WA0022.jpg",
+      "https://uinsgd.ac.id/rektor-uin-sgd-terima-penghargaan-ekowisata-halal-dari-bupati-bandung/",
+    image: null,
   },
 ];
 

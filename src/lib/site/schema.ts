@@ -67,6 +67,8 @@ export const kegiatanSchema = z.object({
   category: text(60),
   title: text(200),
   summary: longText(800),
+  /** Isi artikel lengkap (markdown ringan) untuk halaman redaksi /prodi/kegiatan/[slug]. */
+  body: longText(15000).optional(),
   source: url.optional(),
   image,
 });

@@ -1,7 +1,7 @@
 import { cache } from "react";
 import { getWebsiteContent } from "@/lib/data/provider";
 import { defaultWebsiteConfig } from "./defaults";
-import { isInactivePerson } from "./names";
+import { isInactivePerson, normName } from "./names";
 import { websiteConfigSchema, type WebsiteConfig } from "./schema";
 
 const MISMATCHED_PERSON_EVENT_PHOTOS = new Set([
@@ -401,9 +401,46 @@ function cropPersonPhotos<T>(value: T): T {
   return out as T;
 }
 
+/**
+ * Foto profil default (dari profil Google Scholar di SINTA, afiliasi UIN SGD),
+ * disimpan di /public/prodi/dosen/<slug>.jpg. Dipakai bila data CMS belum punya foto.
+ */
+const DEFAULT_PERSON_PHOTO_SLUGS = new Set([
+  "ahmad-hasan-ridwan",
+  "anisa-ilmia",
+  "annisa-nur-salam",
+  "dudang-gojali",
+  "evi-sopiah",
+  "herry-sutanto",
+  "iwan-setiawan",
+  "kadar-nurjaman",
+  "muhammad-hasanuddin",
+  "muhammad-zaky",
+  "nabiela-rizki-alifa",
+  "neneng-hartati",
+  "ramadhani-irma-tripalupi",
+  "reza-fauzi-nazar",
+  "sofian-al-hakim",
+  "suteja-wira-dana-kusuma",
+  "yuda-septia-fitri",
+]);
+const PERSON_SLUG_ALIASES: Record<string, string> = { "anisa-ilma": "anisa-ilmia" };
+
+function defaultPersonPhoto(name: string): string | null {
+  const raw = normName(name).replace(/\s+/g, "-");
+  const slug = PERSON_SLUG_ALIASES[raw] ?? raw;
+  return DEFAULT_PERSON_PHOTO_SLUGS.has(slug) ? `/prodi/dosen/${slug}.jpg` : null;
+}
+
+function fillPersonPhotos<T extends { name: string; photo?: string | null }>(list: T[]): T[] {
+  return list.map((p) => (p.photo ? p : { ...p, photo: defaultPersonPhoto(p.name) }));
+}
+
 export const getSite = cache(async (): Promise<WebsiteConfig> => {
   try {
     const site = cropPersonPhotos(mergeWebsiteConfig(await getWebsiteContent()));
+    site.pimpinan = fillPersonPhotos(site.pimpinan);
+    site.dosen = fillPersonPhotos(site.dosen);
     // Prodi sudah terakreditasi Unggul; nilai lama yang tersimpan di database
     // ("Baik Sekali") tidak boleh lagi tampil.
     if (/^baik sekali$/i.test(site.identity.prodiAccreditation?.trim() ?? "")) {
@@ -411,6 +448,10 @@ export const getSite = cache(async (): Promise<WebsiteConfig> => {
     }
     return site;
   } catch {
-    return defaultWebsiteConfig;
+    return {
+      ...defaultWebsiteConfig,
+      pimpinan: fillPersonPhotos(defaultWebsiteConfig.pimpinan),
+      dosen: fillPersonPhotos(defaultWebsiteConfig.dosen),
+    };
   }
 });
