@@ -19,14 +19,49 @@ export const contents: ContentItem[] = [
     status: "published",
     divisionId: "div-humas-eksyar",
     authorId: "mbr-husen",
-    body: `Implementasi kewajiban sertifikasi halal bagi produk makanan dan minuman usaha mikro dan kecil (UMK) membuka ruang kontribusi yang sangat luas bagi mahasiswa Ekonomi Syariah. Melalui skema *self-declare* pada program Sertifikasi Halal Gratis (SEHATI) BPJPH, keberadaan Pendamping Proses Produk Halal (P3H) menjadi kunci utama percepatan ekosistem halal di daerah.
+    body: `Di banyak sudut Jawa Barat, dapur rumahan adalah pabrik kecil. Dari sana lahir keripik, sambal kemasan, kue basah, hingga minuman herbal yang dijual di warung, bazar kampus, dan lapak daring. Sebagian besar pelakunya adalah usaha mikro dan kecil (UMK) yang dikelola satu keluarga. Mereka kini berhadapan dengan satu pertanyaan yang sama: bagaimana cara mendapatkan sertifikat halal?
 
-## Tiga Peran Strategis Mahasiswa Ekonomi Syariah
-1. **Edukasi Titik Kritis Kehalalan Bahan**: Membantu pelaku UMKM mengidentifikasi bahan baku, bahan tambahan pangan, dan proses produksi yang bebas dari unsur non-halal sesuai standar SJPH.
-2. **Digitalisasi Pendaftaran SIHALAL**: Mendampingi pelaku usaha mikro yang belum terbiasa dengan administrasi digital dalam mengunggah dokumen Nomor Induk Berusaha (NIB) dan pengajuan sertifikat halal.
-3. **Penguatan Branding & Pemasaran Bisnis Halal**: Mengintegrasikan label halal resmi dengan strategi pemasaran digital dan pengemasan produk agar UMKM lokal naik kelas.
+Pertanyaan itu bukan basa-basi. Undang-Undang Nomor 33 Tahun 2014 tentang Jaminan Produk Halal mewajibkan produk yang masuk, beredar, dan diperdagangkan di Indonesia bersertifikat halal. Untuk makanan dan minuman, kewajiban itu dijalankan bertahap. Usaha menengah dan besar lebih dulu, sementara UMK diberi waktu lebih panjang hingga Oktober 2026. Artinya, tenggat bagi pedagang kecil sudah di depan mata.
 
-Melalui program **Buletin Artikel HMJ Ekonomi Syariah**, mahasiswa didorong untuk terus menuangkan gagasan riset lapangan dan analisis kebijakan ekonomi Islam yang langsung dipublikasikan di portal resmi program studi.`,
+## Jalur *self-declare* dan siapa yang mendampingi
+
+Pemerintah menyadari bahwa sertifikasi reguler, dengan audit oleh Lembaga Pemeriksa Halal, terlalu berat bagi usaha rumahan. Karena itu disediakan jalur pernyataan pelaku usaha atau *self-declare*. Jalur ini ditujukan untuk produk sederhana yang bahannya sudah jelas kehalalannya dan proses produksinya tidak berisiko. Melalui program Sertifikasi Halal Gratis (SEHATI) dari Badan Penyelenggara Jaminan Produk Halal (BPJPH), biayanya pun bisa ditanggung negara.
+
+Namun *self-declare* tidak berarti pelaku usaha dilepas sendirian. Pernyataan mereka harus diverifikasi dan divalidasi oleh Pendamping Proses Produk Halal (P3H) yang terdaftar melalui Lembaga Pendamping. Pendamping inilah yang datang ke tempat produksi, memeriksa bahan, melihat alur pengolahan, lalu memastikan dokumen yang diajukan sesuai kenyataan. Tanpa pendamping, berkas tidak bisa melaju.
+
+Di titik ini persoalannya terlihat jelas. Jumlah UMK sangat besar, sedangkan jumlah pendamping terbatas dan tersebar tidak merata. Banyak pelaku usaha di desa belum pernah mendengar istilah SIHALAL, apalagi mengunggah dokumen ke sistem tersebut.
+
+## Mengapa mahasiswa Ekonomi Syariah cocok mengisi celah ini
+
+Mahasiswa Ekonomi Syariah punya bekal yang jarang dimiliki sekaligus oleh profesi lain. Di kelas mereka mempelajari fikih muamalah dan konsep halal-haram dalam konsumsi. Di mata kuliah industri halal mereka mengenal rantai pasok dan sistem jaminan produk halal. Di mata kuliah kewirausahaan mereka belajar membaca usaha kecil dari kacamata pemiliknya. Gabungan ketiganya membuat mahasiswa bisa berbicara dengan bahasa yang dimengerti pedagang, bukan bahasa regulasi yang kaku.
+
+Program Studi Ekonomi Syariah UIN Sunan Gunung Djati Bandung sendiri menjadikan industri halal sebagai distingsi. Praktikum kewirausahaan prodi, misalnya, sudah menghadirkan pendamping produk halal dari kalangan mahasiswa untuk membantu kelompok praktikum menyiapkan sertifikasi *self-declare*. Pengalaman kecil seperti ini adalah latihan yang baik sebelum terjun ke masyarakat.
+
+## Tiga peran yang bisa diambil
+
+**Pertama, edukasi titik kritis bahan.** Banyak pelaku usaha tidak tahu bahwa bahan yang terlihat aman bisa menyimpan titik kritis, misalnya perisa, pengemulsi, atau bahan olahan pabrik yang tidak mencantumkan sertifikat halal. Mahasiswa dapat membantu menyusun daftar bahan, mengecek status kehalalan pemasok, dan menyarankan pengganti bila perlu.
+
+**Kedua, pendampingan administrasi digital.** Hambatan terbesar sering kali bukan soal kehalalan, melainkan teknis: belum punya Nomor Induk Berusaha (NIB), tidak memiliki surel aktif, atau bingung mengisi formulir daring. Mahasiswa yang terbiasa dengan teknologi dapat membantu pelaku usaha membuat NIB, menyiapkan foto produk dan alur produksi, hingga mengunggah berkas ke SIHALAL.
+
+**Ketiga, penguatan merek setelah sertifikat terbit.** Sertifikat halal baru berdampak bila dikomunikasikan dengan baik. Mahasiswa dapat membantu mendesain ulang kemasan dengan label halal resmi, menulis deskripsi produk untuk lokapasar, dan mengajarkan cara menjelaskan nilai tambah halal kepada pembeli.
+
+## Tantangan yang perlu diantisipasi
+
+Peran ini tidak tanpa risiko. Pendamping memikul tanggung jawab moral dan hukum atas verifikasi yang ia tanda tangani. Mahasiswa yang ingin menjadi P3H perlu mengikuti pelatihan resmi dan memahami batas kewenangannya. Jalur *self-declare* tidak berlaku untuk semua produk. Produk berbahan daging, misalnya, menuntut kepastian penyembelihan yang halal, dan untuk itu dibutuhkan juru sembelih halal yang kompeten.
+
+Tantangan berikutnya adalah keberlanjutan. Pendampingan yang hanya berlangsung satu kali sering berakhir dengan sertifikat yang tidak diperpanjang atau bahan yang diganti tanpa dilaporkan. Karena itu, model terbaik adalah pendampingan berbasis komunitas, misalnya melalui program pengabdian prodi, KKN tematik, atau kelompok studi mahasiswa yang mendampingi UMK yang sama selama beberapa semester.
+
+## Penutup: dari kelas ke kampung
+
+Tenggat sertifikasi halal untuk UMK bisa dibaca sebagai beban, tetapi juga peluang. Bagi pelaku usaha, sertifikat halal membuka pintu ke ritel modern, pasar ekspor, dan kepercayaan konsumen. Bagi mahasiswa Ekonomi Syariah, momentum ini adalah kesempatan untuk membuktikan bahwa ilmu yang dipelajari di kelas punya tempat di dapur-dapur kecil masyarakat.
+
+Langkah awalnya sederhana: ikut pelatihan pendamping, bergabung dengan program pengabdian prodi, dan mulai dari satu warung di sekitar kampus. Ekosistem halal tidak dibangun oleh regulasi semata, tetapi oleh orang-orang yang mau turun tangan.
+
+### Bacaan lanjutan
+
+- Undang-Undang Nomor 33 Tahun 2014 tentang Jaminan Produk Halal.
+- Peraturan Pemerintah Nomor 39 Tahun 2021 tentang Penyelenggaraan Bidang Jaminan Produk Halal, beserta perubahannya.
+- Laman resmi BPJPH (halal.go.id) tentang program SEHATI dan pendaftaran Pendamping PPH.`,
     caption:
       "Buletin Artikel HMJ Ekonomi Syariah Edisi III: Mengulas peran strategis mahasiswa Ekonomi Syariah dalam mengakselerasi sertifikasi halal UMKM di Jawa Barat.",
     hashtags: "#BuletinArtikelHMJ #HMJEksyar #EkonomiSyariahUINSGD #IndustriHalal",
@@ -57,12 +92,45 @@ Melalui program **Buletin Artikel HMJ Ekonomi Syariah**, mahasiswa didorong untu
     status: "published",
     divisionId: "div-humas-eksyar",
     authorId: "mbr-alya",
-    body: `Perkembangan pasar modal syariah di Indonesia menunjukkan tren positif seiring meningkatnya jumlah investor muda dari kalangan mahasiswa. Dua instrumen yang kini menjadi sorotan utama dalam arsitektur keuangan berkelanjutan (*sustainable finance*) adalah **Green Sukuk** (Sukuk Hijau) dan **Saham Syariah** yang tergabung dalam Indeks Saham Syariah Indonesia (ISSI).
+    body: `Bagi banyak mahasiswa, investasi pertama bukan lagi soal membeli emas atau menabung di celengan. Cukup dengan aplikasi di ponsel, siapa pun bisa membeli saham atau surat berharga negara dengan modal yang terjangkau. Pertanyaannya bergeser: ke mana sebaiknya uang itu ditanam? Bagi generasi muda yang peduli pada prinsip syariah sekaligus nasib bumi, dua instrumen layak dikenali lebih dalam, yaitu sukuk hijau (*green sukuk*) dan saham syariah.
 
-## Mengapa Green Sukuk Relevan dengan Maqashid Syariah?
-Penerbitan Green Sukuk tidak hanya memenuhi prinsip bebas *riba*, *gharar*, dan *maisir*, tetapi juga secara langsung membiayai proyek energi terbarukan, transportasi ramah lingkungan, serta pengelolaan limbah berkelanjutan. Hal ini sejalan dengan penjagaan lingkungan hidup (*hifzh al-bi'ah*) sebagai bagian tak terpisahkan dari *Maqashid Syariah*.
+## Mengenal sukuk hijau
 
-Di lingkungan FEBI UIN SGD Bandung, mahasiswa dapat mempelajari analisis fundamental saham syariah dan sukuk secara langsung melalui Galeri Investasi Syariah (GIS) BEI bersama MNC Sekuritas.`,
+Sukuk sering disebut obligasi syariah, padahal cara kerjanya berbeda. Obligasi adalah surat utang yang memberi bunga. Sukuk adalah sertifikat kepemilikan atas aset, manfaat, atau proyek tertentu. Imbal hasil yang diterima pemegang sukuk berasal dari sewa, bagi hasil, atau margin akad yang mendasarinya, bukan dari bunga utang. Karena itu, setiap sukuk harus memiliki aset dasar (*underlying asset*) yang jelas dan akad yang disetujui dewan syariah.
+
+Sukuk hijau menambahkan satu syarat lagi: dana yang terkumpul hanya boleh dipakai untuk proyek yang ramah lingkungan, seperti energi terbarukan, transportasi berkelanjutan, pengelolaan sampah, atau ketahanan terhadap perubahan iklim. Indonesia termasuk pelopor instrumen ini. Pemerintah menerbitkan sukuk hijau global pertama pada 2018, lalu menghadirkan seri ritel agar masyarakat, termasuk mahasiswa, dapat ikut membeli dengan nominal kecil.
+
+## Mengapa relevan dengan maqashid syariah
+
+Tujuan syariah (*maqashid al-syari'ah*) secara klasik mencakup penjagaan agama, jiwa, akal, keturunan, dan harta. Banyak ulama kontemporer menegaskan bahwa menjaga lingkungan termasuk di dalamnya, karena kerusakan alam pada akhirnya mengancam jiwa dan harta manusia. Al-Qur'an sendiri berulang kali mengingatkan agar manusia tidak berbuat kerusakan di muka bumi setelah Allah memperbaikinya.
+
+Dari sudut pandang ini, sukuk hijau memenuhi dua lapis kehalalan. Lapis pertama adalah bentuknya: bebas riba, *gharar* (ketidakjelasan), dan *maisir* (spekulasi). Lapis kedua adalah dampaknya: dana umat dipakai untuk kemaslahatan yang nyata dan terukur. Inilah yang membuat sukuk hijau menarik untuk dikaji, bukan hanya sebagai produk keuangan, tetapi sebagai cara mempraktikkan nilai.
+
+## Saham syariah: memilih perusahaan, bukan sekadar harga
+
+Jika sukuk adalah kepemilikan atas proyek, saham adalah kepemilikan atas perusahaan. Tidak semua saham di bursa memenuhi prinsip syariah. Otoritas Jasa Keuangan menetapkan Daftar Efek Syariah berdasarkan dua jenis penyaringan. Penyaringan bisnis memastikan perusahaan tidak bergerak di usaha yang dilarang, seperti perjudian, minuman keras, atau lembaga keuangan ribawi. Penyaringan keuangan membatasi porsi utang berbasis bunga dan pendapatan tidak halal terhadap keseluruhan usaha.
+
+Saham-saham yang lolos penyaringan itu tergabung dalam Indeks Saham Syariah Indonesia (ISSI). Bagi investor pemula, ISSI berguna sebagai peta awal. Namun lolos penyaringan syariah tidak otomatis berarti perusahaan itu ramah lingkungan. Di sinilah investor muda perlu menambah satu lensa lagi, yaitu kinerja lingkungan, sosial, dan tata kelola perusahaan, yang dikenal dengan istilah ESG.
+
+## Cara mulai bagi mahasiswa
+
+**Pertama, pahami sebelum membeli.** Pelajari akad yang dipakai sebuah sukuk dan bisnis inti perusahaan sebelum membeli sahamnya. Mahasiswa Ekonomi Syariah punya keuntungan karena materi ini diajarkan di kelas pasar modal syariah dan fikih muamalah.
+
+**Kedua, manfaatkan Galeri Investasi Syariah.** FEBI UIN Sunan Gunung Djati Bandung memiliki Galeri Investasi Syariah (GIS) BEI yang secara rutin mengadakan sekolah pasar modal syariah, kunjungan ke Bursa Efek Indonesia, dan pendampingan membuka rekening efek syariah. Belajar bersama jauh lebih aman daripada mengikuti saran di media sosial.
+
+**Ketiga, mulai kecil dan rutin.** Investasi bukan jalan pintas menjadi kaya. Membeli seri sukuk ritel atau menyisihkan sebagian uang saku secara berkala ke saham syariah yang dipahami jauh lebih sehat daripada memburu saham yang sedang ramai dibicarakan.
+
+**Keempat, waspadai investasi bodong.** Pastikan setiap produk terdaftar dan diawasi OJK. Imbal hasil yang dijanjikan tetap dan sangat tinggi hampir selalu menjadi tanda bahaya.
+
+## Penutup
+
+Sukuk hijau dan saham syariah menunjukkan bahwa keuangan Islam tidak berhenti pada larangan riba. Ia menawarkan cara berinvestasi yang menimbang halal-haram sekaligus dampak bagi sesama dan alam. Bagi generasi muda, memilih instrumen seperti ini adalah bentuk kecil dari tanggung jawab yang besar: memastikan uang yang kita tanam ikut menumbuhkan sesuatu yang baik.
+
+### Bacaan lanjutan
+
+- Fatwa DSN-MUI tentang sukuk dan penerapan prinsip syariah di pasar modal.
+- Peraturan OJK tentang kriteria dan penerbitan Daftar Efek Syariah.
+- Laman Kementerian Keuangan tentang Green Sukuk dan Sukuk Tabungan seri hijau.`,
     caption:
       "Buletin Artikel HMJ Ekonomi Syariah Edisi II: Menakar prospek Green Sukuk & Saham Syariah sebagai instrumen investasi berkelanjutan berbasis Maqashid Syariah.",
     hashtags: "#BuletinArtikelHMJ #HMJEksyar #PasarModalSyariah #GreenSukuk #GISBEI",
@@ -93,12 +161,45 @@ Di lingkungan FEBI UIN SGD Bandung, mahasiswa dapat mempelajari analisis fundame
     status: "published",
     divisionId: "div-humas-eksyar",
     authorId: "mbr-ridwan",
-    body: `Wakaf uang (*cash waqf*) memiliki potensi besar sebagai sumber pembiayaan sosial-ekonomi umat yang abadi pokoknya dan produktif manfaatnya. Di era pembayaran digital, integrasi kanal QRIS pada lembaga nazhir wakaf memungkinkan mahasiswa dan masyarakat berwakaf mulai dari nominal terjangkau secara transparan dan *real-time*.
+    body: `Wakaf sering dibayangkan sebagai sebidang tanah untuk masjid, madrasah, atau pemakaman. Gambaran itu tidak salah, tetapi terlalu sempit. Dalam sejarah Islam, wakaf membiayai rumah sakit, perpustakaan, beasiswa, bahkan sumur umum. Kini, ketika pembayaran cukup dilakukan dengan memindai kode QR, wakaf punya peluang untuk kembali menjadi gerakan yang melibatkan siapa saja, termasuk mahasiswa dengan uang saku terbatas.
 
-## Kunci Kepercayaan Muzakki dan Wakif Muda
-1. **Transparansi Laporan Dampak (*Impact Reporting*)**: Wakif generasi Z membutuhkan pembaruan berkala mengenai penyaluran hasil investasi wakaf, baik untuk beasiswa pendidikan maupun pemberdayaan usaha mikro.
-2. **Tata Kelola Nazhir Profesional**: Sinergi antara nazhir tersertifikasi BWI dengan lembaga keuangan syariah penerima wakaf uang (LKS-PWU).
-3. **Literasi Kampus**: Melalui Buletin Mahasiswa dan mata kuliah Manajemen ZISWAF, mahasiswa Ekonomi Syariah UIN SGD terus mengampanyekan gerakan sadar wakaf produktif.`,
+## Apa itu wakaf uang
+
+Wakaf uang (*cash waqf*) adalah wakaf yang diberikan dalam bentuk uang. Majelis Ulama Indonesia telah menyatakan kebolehannya, dan Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf memberinya dasar hukum. Prinsipnya sama dengan wakaf lain: pokoknya tidak boleh berkurang, sedangkan manfaatnya disalurkan untuk kebaikan.
+
+Agar pokok wakaf tetap utuh, uang tersebut dikelola oleh nazhir, yaitu pihak yang menerima amanah wakaf. Nazhir menempatkannya pada instrumen yang aman dan sesuai syariah, misalnya deposito syariah, sukuk, atau usaha produktif. Hasil pengelolaan itulah yang dibagikan, sementara pokoknya terus bekerja. Penerimaan wakaf uang dilakukan melalui Lembaga Keuangan Syariah Penerima Wakaf Uang (LKS-PWU) yang ditunjuk Kementerian Agama, dan nazhirnya terdaftar di Badan Wakaf Indonesia (BWI).
+
+## QRIS mengubah cara orang berwakaf
+
+Selama ini, hambatan terbesar wakaf uang adalah kepraktisan. Calon wakif harus datang ke kantor lembaga atau mentransfer ke rekening tertentu, lalu menunggu konfirmasi. Bagi anak muda yang terbiasa membayar kopi dengan ponsel, proses itu terasa jauh.
+
+QRIS (*Quick Response Code Indonesian Standard*) memangkas jarak tersebut. Dengan satu kode yang bisa dipindai dari aplikasi bank atau dompet digital mana pun, wakif dapat menyerahkan wakaf dalam hitungan detik. Nominalnya pun bisa disesuaikan dengan kemampuan. Bila setiap mahasiswa menyisihkan sedikit dari uang jajannya setiap pekan, jumlah yang terkumpul dalam satu tahun bisa sangat berarti.
+
+Namun kemudahan membayar hanyalah setengah cerita. Setengah lainnya, dan justru yang paling menentukan, adalah kepercayaan.
+
+## Tiga kunci kepercayaan wakif muda
+
+**Transparansi dampak.** Generasi muda ingin tahu ke mana uangnya pergi. Laporan tahunan yang tebal jarang dibaca. Yang lebih efektif adalah kabar rutin yang ringkas: berapa dana terkumpul, di mana ditempatkan, berapa hasilnya, dan siapa yang menerima manfaat. Contohnya jumlah mahasiswa yang dibantu biaya kuliahnya atau usaha mikro yang mendapat modal.
+
+**Tata kelola nazhir yang profesional.** Wakaf adalah amanah jangka panjang. Nazhir harus terdaftar, memahami manajemen investasi syariah, dan memisahkan dengan tegas antara pokok wakaf dan hasilnya. Kerja sama dengan LKS-PWU dan pengawasan BWI menjadi pagar agar dana tidak disalahgunakan.
+
+**Kedekatan program.** Orang lebih mudah berwakaf untuk sesuatu yang dekat dengannya. Wakaf untuk beasiswa adik tingkat, perbaikan fasilitas ibadah kampus, atau modal usaha mahasiswa terasa lebih nyata daripada program yang abstrak.
+
+## Peran kampus dan mahasiswa Ekonomi Syariah
+
+Kampus adalah laboratorium yang ideal untuk wakaf uang digital. Ada komunitas yang jelas, kebutuhan yang nyata, dan sumber daya manusia yang memahami teorinya. Mahasiswa Ekonomi Syariah mempelajari manajemen zakat, infak, sedekah, dan wakaf (ZISWAF), sehingga dapat berperan sebagai penggerak literasi sekaligus pengawas yang kritis.
+
+Beberapa langkah bisa dimulai dari himpunan mahasiswa: membuat kampanye wakaf dengan target dan laporan yang jelas, bekerja sama dengan nazhir resmi alih-alih mengelola dana sendiri, dan menjadikan kegiatan ini bahan riset atau tugas mata kuliah. Dengan begitu, gerakan wakaf tidak hanya mengumpulkan dana, tetapi juga melatih tata kelola yang baik.
+
+## Penutup
+
+Wakaf uang melalui QRIS mempertemukan tradisi filantropi Islam yang berusia berabad-abad dengan kebiasaan digital generasi hari ini. Teknologinya sudah tersedia. Yang perlu dibangun adalah kepercayaan, dan kepercayaan lahir dari transparansi, tata kelola, serta program yang dekat dengan kehidupan wakif. Mahasiswa Ekonomi Syariah berada di posisi yang tepat untuk memulainya, cukup dari satu kode QR di sudut kampus.
+
+### Bacaan lanjutan
+
+- Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf.
+- Fatwa MUI tentang Wakaf Uang (2002).
+- Peraturan Badan Wakaf Indonesia tentang pedoman pengelolaan dan pengembangan harta benda wakaf uang.`,
     caption:
       "Buletin Artikel HMJ Ekonomi Syariah Edisi I: Transformasi Wakaf Uang Digital melalui QRIS dan peran generasi muda dalam filantropi Islam.",
     hashtags: "#BuletinArtikelHMJ #HMJEksyar #WakafProduktif #ZISWAF #UINSGD",

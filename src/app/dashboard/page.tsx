@@ -20,11 +20,6 @@ import {
   relativeFromNow,
 } from "@/lib/format/dates";
 import type { ContentItem } from "@/lib/data/types";
-import {
-  ContentDistributionCard,
-  TopPagesList,
-  ViewsAreaChart,
-} from "@/components/dashboard/dashboard-charts";
 
 // Selalu render ulang agar data statistik dan konten selalu mutakhir
 export const dynamic = "force-dynamic";
@@ -49,10 +44,7 @@ export default async function DashboardPage() {
 
   const waiting = contents.filter((c) => REVIEW.includes(c.status));
   const publishedCount = contents.filter((c) => c.status === "published").length;
-  const draftCount = contents.filter(
-    (c) => c.status === "draft" || c.status === "idea",
-  ).length;
-  const totalViews = views.reduce((sum, v) => sum + v.count, 0);
+    const totalViews = views.reduce((sum, v) => sum + v.count, 0);
 
   const stats = [
     {
@@ -116,6 +108,28 @@ export default async function DashboardPage() {
 
       {member.role === "admin" && <OpsAlerts />}
 
+      {/* 4 Kartu KPI Ringkas */}
+      <dl className="mt-6 grid grid-cols-2 gap-3.5 lg:grid-cols-4">
+        {stats.map((s) => (
+          <Link
+            key={s.label}
+            href={s.href}
+            className={`rounded-2xl border p-4 transition-all hover:scale-[1.01] ${
+              s.highlight
+                ? "border-amber-500/40 bg-amber-500/[0.04] dark:border-amber-400/30 dark:bg-amber-400/[0.03]"
+                : "border-foreground/[0.08] bg-canvas hover:border-foreground/20 dark:border-white/[0.08]"
+            }`}
+          >
+            <dt className="text-[13px] font-medium text-foreground/60">{s.label}</dt>
+            <dd className="mt-1.5 text-[28px] font-extrabold tabular-nums tracking-tight text-foreground">
+              {s.value}
+            </dd>
+            <p className="mt-1 text-[13px] text-foreground/60">{s.desc}</p>
+          </Link>
+        ))}
+      </dl>
+
+
       {/* Hari ini: tugas saya dan jadwal minggu ini, paling atas */}
       <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         {/* Perlu review */}
@@ -127,7 +141,7 @@ export default async function DashboardPage() {
             </span>
           </header>
           {waiting.length === 0 ? (
-            <p className="py-6 text-[13px] text-foreground/60">
+            <p className="py-4 text-[13px] text-foreground/60">
               Tidak ada yang menunggu. Semua konten sudah diperiksa.
             </p>
           ) : (
@@ -163,7 +177,7 @@ export default async function DashboardPage() {
             </Link>
           </header>
           {events.length === 0 ? (
-            <p className="py-6 text-[13px] text-foreground/60">
+            <p className="py-4 text-[13px] text-foreground/60">
               Belum ada agenda kegiatan dalam 30 hari ke depan.
             </p>
           ) : (
@@ -195,40 +209,8 @@ export default async function DashboardPage() {
         </section>
       </div>
 
-      {/* 4 Kartu KPI Ringkas */}
-      <dl className="mt-6 grid grid-cols-2 gap-3.5 lg:grid-cols-4">
-        {stats.map((s) => (
-          <Link
-            key={s.label}
-            href={s.href}
-            className={`rounded-2xl border p-4 transition-all hover:scale-[1.01] ${
-              s.highlight
-                ? "border-amber-500/40 bg-amber-500/[0.04] dark:border-amber-400/30 dark:bg-amber-400/[0.03]"
-                : "border-foreground/[0.08] bg-canvas hover:border-foreground/20 dark:border-white/[0.08]"
-            }`}
-          >
-            <dt className="text-[13px] font-medium text-foreground/60">{s.label}</dt>
-            <dd className="mt-1.5 text-[28px] font-extrabold tabular-nums tracking-tight text-foreground">
-              {s.value}
-            </dd>
-            <p className="mt-1 text-[13px] text-foreground/60">{s.desc}</p>
-          </Link>
-        ))}
-      </dl>
-
-      {/* Baris Grafik & Distribusi */}
-      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
-        <ViewsAreaChart data={views} />
-        <ContentDistributionCard
-          published={publishedCount}
-          review={waiting.length}
-          draft={draftCount}
-        />
-      </div>
-
-      {/* Baris Halaman Populer & Konten Terbaru */}
-      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
-        <TopPagesList views={views} />
+      {/* Konten terbaru (grafik & halaman populer ada di Laporan) */}
+      <div className="mt-6">
 
         {/* Konten terbaru */}
         <section className="min-w-0 rounded-2xl border border-foreground/[0.08] bg-canvas p-5 shadow-xs dark:border-white/[0.08]">

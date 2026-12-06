@@ -408,8 +408,8 @@ body {
 
 /* Marquee mitra di website prodi */
 @keyframes marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
 }
 
 
@@ -453,6 +453,16 @@ body {
     --color-accent-soft: #122826;
     --color-sand: #e9cf98;
     --color-navy: #0b2433;
+  }
+
+  /* Bidang berwarna aksen berisi teks putih: di mode gelap aksen menjadi
+     hijau muda (untuk tautan), jadi latarnya dipertahankan gelap agar
+     teks putih tetap terbaca (mis. tombol "Hubungi Admin Jurusan"). */
+  :is(.prodi-site, [data-site-theme]) .bg-accent {
+    background-color: #237a74;
+  }
+  :is(.prodi-site, [data-site-theme]) .bg-accent:is(.hover\:bg-accent-strong, .hover\:bg-accent-hover):hover {
+    background-color: #1a5f5a;
   }
 }
 

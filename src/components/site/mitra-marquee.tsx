@@ -52,70 +52,66 @@ export const STRATEGIC_PARTNERS: MitraItem[] = [
   },
   {
     name: "Pegadaian Syariah",
-    logo: "/prodi/mitra/pegadaian.svg",
+    logo: "/prodi/mitra/pegadaian.png",
     url: "https://pegadaian.co.id",
   },
   {
     name: "BPRS HIK Parahyangan",
-    logo: "/prodi/mitra/hik.svg",
+    logo: "/prodi/mitra/hik.png",
     url: "https://bprshikparahyangan.co.id",
   },
   {
     name: "Badan Wakaf Indonesia",
-    logo: "/prodi/mitra/bwi.svg",
+    logo: "/prodi/mitra/bwi.png",
     url: "https://bwi.go.id",
   },
 ];
+
+function LogoRow({ hidden = false }: { hidden?: boolean }) {
+  return (
+    <ul className="flex shrink-0 items-center" aria-hidden={hidden || undefined}>
+      {STRATEGIC_PARTNERS.map((p) => (
+        <li key={p.name} className="shrink-0 px-6 sm:px-8">
+          <a
+            href={p.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            tabIndex={hidden ? -1 : undefined}
+            title={p.name}
+            className="flex h-10 w-[120px] items-center justify-center opacity-80 transition-opacity hover:opacity-100 sm:h-11 sm:w-[140px]"
+          >
+            {/* Semua logo dimuat langsung (bukan lazy) dan ukurannya tetap,
+                supaya strip tidak melompat saat logo baru selesai dimuat. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={p.logo}
+              alt={hidden ? "" : p.name}
+              width={140}
+              height={44}
+              decoding="async"
+              className="max-h-full max-w-full object-contain dark:brightness-125"
+            />
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export function MitraMarquee() {
   return (
     <section className="border-t border-hairline/60 bg-[#FAF9F5] py-7 sm:py-9 dark:bg-[#0B171C]">
       <div className="mx-auto max-w-[1320px] px-4 text-center">
-        <p className="text-[14px] sm:text-[14px] font-bold uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">
-          Kemitraan &amp; Jejaring Industri Resmi
+        <p className="text-[14px] font-bold uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">
+          Mitra &amp; jejaring industri
         </p>
       </div>
 
-      {/* Marquee Strip: Murni Logo Mengalir Mulus Tanpa Border */}
-      <div className="relative mt-5 w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)] [-webkit-mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
-        <div className="flex w-max items-center gap-10 sm:gap-14 animate-[marquee_35s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:animate-none">
-          {STRATEGIC_PARTNERS.map((p, i) => (
-            <a
-              key={`p1-${p.name}-${i}`}
-              href={p.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex shrink-0 items-center justify-center transition-all duration-300 hover:scale-110"
-              title={p.name}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={p.logo}
-                alt={p.name}
-                loading="lazy"
-                className="h-8 sm:h-9 w-auto max-w-[125px] sm:max-w-[145px] object-contain transition-all duration-300 dark:brightness-125 dark:contrast-125 dark:drop-shadow-[0_1px_3px_rgba(255,255,255,0.4)]"
-              />
-            </a>
-          ))}
-          {/* Looping clone tanpa jeda */}
-          {STRATEGIC_PARTNERS.map((p, i) => (
-            <a
-              key={`p1-clone-${p.name}-${i}`}
-              href={p.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex shrink-0 items-center justify-center transition-all duration-300 hover:scale-110"
-              title={p.name}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={p.logo}
-                alt={p.name}
-                loading="lazy"
-                className="h-8 sm:h-9 w-auto max-w-[125px] sm:max-w-[145px] object-contain transition-all duration-300 dark:brightness-125 dark:contrast-125 dark:drop-shadow-[0_1px_3px_rgba(255,255,255,0.4)]"
-              />
-            </a>
-          ))}
+      <div className="group relative mt-5 w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+        {/* Dua baris identik; animasi menggeser tepat satu baris (-50%) lalu mengulang tanpa sambungan. */}
+        <div className="flex w-max animate-[marquee_40s_linear_infinite] [backface-visibility:hidden] [will-change:transform] group-hover:[animation-play-state:paused] motion-reduce:animate-none">
+          <LogoRow />
+          <LogoRow hidden />
         </div>
       </div>
     </section>

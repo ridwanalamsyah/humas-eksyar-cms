@@ -1,6 +1,7 @@
 import { AppHeader } from "@/components/layout/app-header";
 import { isSuperAdminEmail } from "@/lib/auth/admins";
 import { Sidebar } from "@/components/layout/sidebar";
+import { MobileNav } from "@/components/layout/mobile-nav";
 import { getCurrentMember, listNotifications } from "@/lib/data/provider";
 import { cn } from "@/lib/utils";
 import { CmsPageTransition, PendingAccountView } from "@/components/layout/switch-account-button";
@@ -57,7 +58,7 @@ export async function AppShell({
       <Sidebar member={member} />
       <main
         className={cn(
-          "mx-auto w-full px-4 pb-16 sm:px-8",
+          hideDock ? "mx-auto w-full px-4 pb-16 sm:px-8" : "mx-auto w-full px-4 pb-28 sm:px-8 lg:pb-16",
           topGap === "default" ? "pt-4 sm:pt-6" : "pt-3 sm:pt-4",
           widthClass,
         )}
@@ -67,6 +68,7 @@ export async function AppShell({
           <CmsPageTransition>{children}</CmsPageTransition>
         </div>
       </main>
+      {!hideDock && <MobileNav member={member} />}
     </div>
   );
 }

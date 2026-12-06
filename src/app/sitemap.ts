@@ -1,4 +1,6 @@
 import type { MetadataRoute } from "next";
+import { getSite } from "@/lib/site/get-site";
+import { kegiatanHref } from "@/lib/site/kegiatan";
 import { listPublishedNews } from "@/lib/site/content";
 import { SITE_URL } from "@/lib/site/url";
 
@@ -13,7 +15,7 @@ const PAGES = [
 
 /** Peta situs untuk mesin pencari: halaman utama + setiap berita yang terbit. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const news = await listPublishedNews().catch(() => []);
+  const [news, site] = await Promise.all([listPublishedNews().catch(() => []), getSite()]);
   return [
     ...PAGES.map((p) => ({ url: `${SITE_URL}${p || "/"}`, changeFrequency: "weekly" as const, priority: p ? 0.7 : 1 })),
     ...news.map((n) => ({
@@ -21,6 +23,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: n.updatedAt,
       changeFrequency: "monthly" as const,
       priority: 0.6,
+    })),
+    ...site.kegiatan.map((k) => ({
+      url: `${SITE_URL}${kegiatanHref(k)}`,
+      lastModified: k.date,
+      changeFrequency: "yearly" as const,
+      priority: 0.5,
     })),
   ];
 }

@@ -26,7 +26,7 @@ type Item = { href: string; label: string; icon: LucideIcon; external?: boolean 
  * Lima menu utama (Beranda, Konten, Jadwal, Media, Website); sisanya di
  * "Lainnya". "Tulis konten" ada sebagai tombol di Beranda dan Konten.
  */
-function groupsFor(role: Member["role"]): { title: string; items: Item[] }[] {
+export function groupsFor(role: Member["role"]): { title: string; items: Item[] }[] {
   // Penulis mahasiswa (HMJ & kontributor artikel)
   if (role === "anggota") {
     return [

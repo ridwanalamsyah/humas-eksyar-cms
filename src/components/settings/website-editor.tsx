@@ -645,7 +645,7 @@ const RAW_TABS: { value: string; label: string; sections: SectionSpec[] }[] = [
       {
         key: "kegiatan",
         title: "Sorotan kegiatan",
-        hint: "Tampil di beranda (saat belum ada berita), halaman Mahasiswa, dan Berita.",
+        hint: "Setiap kegiatan punya halaman artikel sendiri di website. Tampil di beranda, halaman Mahasiswa, dan Berita.",
         kind: "list",
         itemTitle: (k) => String(k.title || "Kegiatan baru"),
         fields: [
@@ -657,10 +657,16 @@ const RAW_TABS: { value: string; label: string; sections: SectionSpec[] }[] = [
             type: "text",
             placeholder: "Akademik / Pengabdian / Karir",
           },
-          { name: "summary", label: "Ringkasan", type: "textarea", wide: true },
+          { name: "summary", label: "Ringkasan (1–2 kalimat)", type: "textarea", wide: true },
+          {
+            name: "body",
+            label: "Isi artikel lengkap (paragraf dipisah baris kosong, ## untuk subjudul)",
+            type: "textarea",
+            wide: true,
+          },
           {
             name: "source",
-            label: "Tautan sumber (opsional)",
+            label: "Sumber rujukan (opsional)",
             type: "url",
             wide: true,
           },
@@ -676,6 +682,7 @@ const RAW_TABS: { value: string; label: string; sections: SectionSpec[] }[] = [
           date: new Date().toISOString().slice(0, 10),
           category: "Akademik",
           summary: "",
+          body: "",
           source: "",
           image: null,
         },
@@ -2075,7 +2082,7 @@ function FieldInput({
         <div>
           <Field label={spec.label} hint={spec.hint}>
             <textarea
-              rows={3}
+              rows={spec.name === "body" ? 14 : 3}
               value={String(value ?? "")}
               placeholder={spec.placeholder}
               onChange={(e) => onChange(e.target.value)}
