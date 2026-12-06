@@ -5,7 +5,6 @@ import Link from "next/link";
 import { signOut } from "next-auth/react";
 import {
   LogOut,
-  ShieldCheck,
   ChevronRight,
   Palette,
   Tag,
@@ -14,6 +13,7 @@ import {
   Inbox,
   BarChart3,
   Camera,
+  BookOpen,
 } from "lucide-react";
 import { GlassCard } from "@/components/ui/glass-card";
 import { Avatar } from "@/components/common/avatar";
@@ -37,11 +37,32 @@ export function SettingsPanels({ member }: Props) {
     member.role === "pengurus" ||
     isSuperAdmin;
 
+  const groups: { label: string; items: LinkItem[] }[] = [
+    {
+      label: "Website",
+      items: [
+        { href: "/settings/website", icon: Globe, title: "Isi website prodi", desc: "Beranda, akademik, kegiatan, dosen, layanan" },
+        { href: "/settings/formulir", icon: Inbox, title: "Kotak masuk", desc: "Kiriman formulir dan pendaftaran" },
+        { href: "/settings/skripsi", icon: BookOpen, title: "Direktori skripsi", desc: "Data untuk Cek Judul" },
+        { href: "/content/instagram", icon: Camera, title: "Instagram", desc: "Ubah unggahan jadi berita" },
+      ],
+    },
+    {
+      label: "Redaksi & tim",
+      items: [
+        { href: "/settings/members", icon: UsersIcon, title: "Anggota & peran", desc: "Tambah anggota, atur akses" },
+        { href: "/settings/rubrics", icon: Tag, title: "Rubrik konten", desc: "Kategori tulisan" },
+        { href: "/settings/branding", icon: Palette, title: "Identitas konten", desc: "Nama, penutup caption, tagar" },
+        { href: "/settings/kinerja", icon: BarChart3, title: "Laporan", desc: "Pengunjung, unduh data, cadangan" },
+      ],
+    },
+  ];
+
   return (
     <div className="mt-4 space-y-6">
       <GlassCard variant="thick" className="p-5">
         <div className="flex flex-wrap items-center gap-4">
-          <Avatar member={member} size={64} />
+          <Avatar member={member} size={56} />
           <div className="min-w-0 flex-1">
             <p className="font-display text-lg font-semibold tracking-tight">
               {member.name}
@@ -52,136 +73,60 @@ export function SettingsPanels({ member }: Props) {
               <Pill>Angkatan {member.angkatan}</Pill>
             </div>
           </div>
-          <Button variant="ghost" size="sm" asChild className="shrink-0">
-            <Link href="/profile/edit">Ubah</Link>
-          </Button>
+          <div className="flex w-full shrink-0 gap-1 border-t border-foreground/[0.07] pt-3 sm:w-auto sm:border-0 sm:pt-0">
+            <Button variant="ghost" size="sm" asChild>
+              <Link href="/profile/edit">Ubah profil</Link>
+            </Button>
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => signOut({ redirectTo: "/login" })}
+            >
+              <LogOut className="size-3.5" strokeWidth={1.75} /> Keluar
+            </Button>
+          </div>
         </div>
       </GlassCard>
 
       {canManage && (
-        <Panel
-          icon={<ShieldCheck className="size-4" strokeWidth={1.75} />}
-          title="Kelola Website & Tim"
-          hint="Pengaturan konten website, anggota, dan fitur."
-        >
-          <div className="flex w-full flex-col gap-2">
-            <AdminLink
-              href="/settings/website"
-              icon={<Globe className="size-4" strokeWidth={1.75} />}
-              title="Website Prodi"
-              desc="Semua isi website: beranda, akademik, kalender, lomba, beasiswa, karier, kamus, zakat, sertifikat, layanan."
-            />
-            <AdminLink
-              href="/settings/formulir"
-              icon={<Inbox className="size-4" strokeWidth={1.75} />}
-              title="Kotak masuk"
-              desc="Kiriman formulir, pertanyaan, dan pendaftaran acara dari website."
-            />
-            <AdminLink
-              href="/content/instagram"
-              icon={<Camera className="size-4" strokeWidth={1.75} />}
-              title="Instagram"
-              desc="Sambungkan akun resmi dan ubah unggahan jadi berita."
-            />
-            <AdminLink
-              href="/settings/kinerja"
-              icon={<BarChart3 className="size-4" strokeWidth={1.75} />}
-              title="Laporan"
-              desc="Pengunjung website, laporan bulanan, unduh data, dan cadangan."
-            />
-            <AdminLink
-              href="/settings/skripsi"
-              icon={<Tag className="size-4" strokeWidth={1.75} />}
-              title="Direktori skripsi"
-              desc="Data untuk fitur Cek Judul di website prodi."
-            />
-            <AdminLink
-              href="/settings/branding"
-              icon={<Palette className="size-4" strokeWidth={1.75} />}
-              title="Identitas konten"
-              desc="Nama organisasi, penutup caption, dan tagar bawaan."
-            />
-            <AdminLink
-              href="/settings/rubrics"
-              icon={<Tag className="size-4" strokeWidth={1.75} />}
-              title="Rubrik konten"
-              desc="Tambah atau ubah kategori konten."
-            />
-            <AdminLink
-              href="/settings/members"
-              icon={<UsersIcon className="size-4" strokeWidth={1.75} />}
-              title="Anggota & peran"
-              desc="Tambah, hapus, dan atur peran anggota."
-            />
-          </div>
-        </Panel>
+        <div className="grid gap-6 md:grid-cols-2">
+          {groups.map((g) => (
+            <section key={g.label}>
+              <h2 className="mb-2 px-1 text-[12px] font-medium uppercase tracking-wide text-foreground/55">
+                {g.label}
+              </h2>
+              <GlassCard className="divide-y divide-foreground/[0.07] overflow-hidden p-0 dark:divide-white/[0.07]">
+                {g.items.map((it) => (
+                  <AdminLink key={it.href} {...it} />
+                ))}
+              </GlassCard>
+            </section>
+          ))}
+        </div>
       )}
-
-      <Panel
-        icon={<ShieldCheck className="size-4" strokeWidth={1.75} />}
-        title="Akun"
-      >
-        <Button
-          variant="ghost"
-          size="sm"
-          onClick={() => signOut({ redirectTo: "/login" })}
-        >
-          <LogOut className="size-3.5" strokeWidth={1.75} /> Keluar dari akun
-        </Button>
-      </Panel>
     </div>
   );
 }
 
-function Panel({
-  icon,
-  title,
-  hint,
-  children,
-}: {
-  icon: React.ReactNode;
-  title: React.ReactNode;
-  hint?: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <GlassCard className="p-5">
-      <div className="flex items-center gap-2 text-[13px] text-foreground/60">
-        {icon}
-        {title}
-      </div>
-      {hint && (
-        <p className="mt-1 text-[13px] text-foreground/65">{hint}</p>
-      )}
-      <div className="mt-3 flex flex-wrap items-center gap-2">{children}</div>
-    </GlassCard>
-  );
-}
-
-function AdminLink({
-  href,
-  icon,
-  title,
-  desc,
-}: {
+type LinkItem = {
   href: string;
-  icon: React.ReactNode;
+  icon: React.ComponentType<{ className?: string; strokeWidth?: number }>;
   title: string;
   desc: string;
-}) {
+};
+
+function AdminLink({ href, icon: Icon, title, desc }: LinkItem) {
   return (
     <Link
       href={href}
-      className="group flex w-full items-center gap-3 rounded-2xl border border-foreground/10 bg-foreground/[0.03] px-3 py-2.5 text-left transition-colors hover:border-brand-500/30 hover:bg-brand-500/5 dark:border-white/10 dark:bg-white/[0.03]"
+      className="group flex w-full items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-brand-500/5"
     >
-      <span className="inline-flex size-8 items-center justify-center rounded-full bg-brand-500/10 text-brand-600 dark:text-brand-300">
-        {icon}
-      </span>
+      <Icon className="size-4 shrink-0 text-brand-600 dark:text-brand-300" strokeWidth={1.75} />
       <span className="min-w-0 flex-1">
-        <span className="block text-[13px] font-medium leading-tight">{title}</span>
-        <span className="block text-[13px] text-foreground/60">{desc}</span>
+        <span className="block text-[14px] font-medium leading-tight">{title}</span>
+        <span className="block truncate text-[12.5px] text-foreground/60">{desc}</span>
       </span>
-      <ChevronRight className="size-4 text-foreground/60 transition-transform group-hover:translate-x-0.5" strokeWidth={1.75} />
+      <ChevronRight className="size-4 text-foreground/40 transition-transform group-hover:translate-x-0.5" strokeWidth={1.75} />
     </Link>
   );
 }
